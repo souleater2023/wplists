@@ -1478,20 +1478,20 @@
   {
     "name": "Academica",
     "slug": "academica",
-    "version": "2.1.4",
+    "version": "3.0.2",
     "author_name": "WPZOOM",
     "author_url": "https://profiles.wordpress.org/wpzoom/",
     "rating": 68,
     "num_ratings": 12,
-    "requires_wordpress": "6.0",
+    "requires_wordpress": "6.6",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/academica/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/academica/screenshot.png?ver=2.1.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/academica/screenshot.png?ver=3.0.2",
     "homepage": "https://wordpress.org/themes/academica/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/academica.2.1.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/academica.3.0.2.zip"
   },
   {
     "name": "Academy FSE",
@@ -11810,7 +11810,7 @@
   {
     "name": "Ariade",
     "slug": "ariade",
-    "version": "1.7.137",
+    "version": "1.7.139",
     "author_name": "Shivaji Mitra",
     "author_url": "https://profiles.wordpress.org/anblik/",
     "rating": 0,
@@ -11818,12 +11818,12 @@
     "requires_wordpress": "6.6",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/ariade/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/ariade/screenshot.png?ver=1.7.137",
+    "screenshot_url": "//ts.w.org/wp-content/themes/ariade/screenshot.png?ver=1.7.139",
     "homepage": "https://wordpress.org/themes/ariade/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/ariade.1.7.137.zip"
+    "download_link": "https://downloads.wordpress.org/theme/ariade.1.7.139.zip"
   },
   {
     "name": "Aribest",
@@ -25976,7 +25976,7 @@
   {
     "name": "BlackNews",
     "slug": "blacknews",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -25984,12 +25984,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/blacknews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/blacknews/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/blacknews/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/blacknews/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/blacknews.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/blacknews.2.2.1.zip"
   },
   {
     "name": "Blackoot Lite",
@@ -30386,7 +30386,7 @@
   {
     "name": "BlogChrome",
     "slug": "blogchrome",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -30394,12 +30394,12 @@
     "requires_wordpress": "",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/blogchrome/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/blogchrome/screenshot.png?ver=1.1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/blogchrome/screenshot.png?ver=1.1.1",
     "homepage": "https://wordpress.org/themes/blogchrome/",
     "template": "chromenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/blogchrome.1.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/blogchrome.1.1.1.zip"
   },
   {
     "name": "Blogdaily",
@@ -36596,7 +36596,7 @@
   {
     "name": "Bosa",
     "slug": "bosa",
-    "version": "1.7.0",
+    "version": "1.7.1",
     "author_name": "Bosa Themes",
     "author_url": "https://profiles.wordpress.org/bosathemes/",
     "rating": 92,
@@ -36604,12 +36604,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/bosa/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/bosa/screenshot.png?ver=1.7.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/bosa/screenshot.png?ver=1.7.1",
     "homepage": "https://wordpress.org/themes/bosa/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/bosa.1.7.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/bosa.1.7.1.zip"
   },
   {
     "name": "Bosa Accounting",
@@ -36722,20 +36722,20 @@
   {
     "name": "Bosa App Hub",
     "slug": "bosa-app-hub",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "author_name": "Bosa Themes",
     "author_url": "https://profiles.wordpress.org/bosathemes/",
     "rating": 0,
     "num_ratings": 0,
-    "requires_wordpress": "",
-    "requires_php": "5.6",
+    "requires_wordpress": "6.5",
+    "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/bosa-app-hub/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-app-hub/screenshot.png?ver=1.0.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-app-hub/screenshot.png?ver=1.0.2",
     "homepage": "https://wordpress.org/themes/bosa-app-hub/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/bosa-app-hub.1.0.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/bosa-app-hub.1.0.2.zip"
   },
   {
     "name": "Bosa Bakery",
@@ -36884,20 +36884,20 @@
   {
     "name": "Bosa Business Coach",
     "slug": "bosa-business-coach",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "author_name": "Bosa Themes",
     "author_url": "https://profiles.wordpress.org/bosathemes/",
     "rating": 0,
     "num_ratings": 0,
-    "requires_wordpress": "",
-    "requires_php": "5.6",
+    "requires_wordpress": "6.5",
+    "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/bosa-business-coach/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-business-coach/screenshot.png?ver=1.0.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-business-coach/screenshot.png?ver=1.0.4",
     "homepage": "https://wordpress.org/themes/bosa-business-coach/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/bosa-business-coach.1.0.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/bosa-business-coach.1.0.4.zip"
   },
   {
     "name": "Bosa Business Firm",
@@ -36956,7 +36956,7 @@
   {
     "name": "Bosa Call Center",
     "slug": "bosa-call-center",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "author_name": "Bosa Themes",
     "author_url": "https://profiles.wordpress.org/bosathemes/",
     "rating": 0,
@@ -36964,12 +36964,12 @@
     "requires_wordpress": "",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/bosa-call-center/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-call-center/screenshot.png?ver=1.0.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-call-center/screenshot.png?ver=1.0.2",
     "homepage": "https://wordpress.org/themes/bosa-call-center/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/bosa-call-center.1.0.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/bosa-call-center.1.0.2.zip"
   },
   {
     "name": "Bosa Charity",
@@ -37406,20 +37406,20 @@
   {
     "name": "Bosa Educare",
     "slug": "bosa-educare",
-    "version": "1.0.2",
+    "version": "1.0.4",
     "author_name": "Bosa Themes",
     "author_url": "https://profiles.wordpress.org/bosathemes/",
     "rating": 0,
     "num_ratings": 0,
-    "requires_wordpress": "4.7",
-    "requires_php": "5.6",
+    "requires_wordpress": "6.5",
+    "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/bosa-educare/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-educare/screenshot.png?ver=1.0.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-educare/screenshot.png?ver=1.0.4",
     "homepage": "https://wordpress.org/themes/bosa-educare/",
     "template": "bosa",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/bosa-educare.1.0.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/bosa-educare.1.0.4.zip"
   },
   {
     "name": "Bosa Education Hub",
@@ -37964,20 +37964,20 @@
   {
     "name": "Bosa Medical Care",
     "slug": "bosa-medical-care",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "author_name": "Bosa Themes",
     "author_url": "https://profiles.wordpress.org/bosathemes/",
     "rating": 0,
     "num_ratings": 0,
-    "requires_wordpress": "",
-    "requires_php": "5.6",
+    "requires_wordpress": "6.5",
+    "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/bosa-medical-care/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-medical-care/screenshot.png?ver=1.0.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-medical-care/screenshot.png?ver=1.0.2",
     "homepage": "https://wordpress.org/themes/bosa-medical-care/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/bosa-medical-care.1.0.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/bosa-medical-care.1.0.2.zip"
   },
   {
     "name": "Bosa Medical Health",
@@ -38090,7 +38090,7 @@
   {
     "name": "Bosa Pharmacy",
     "slug": "bosa-pharmacy",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "author_name": "Bosa Themes",
     "author_url": "https://profiles.wordpress.org/bosathemes/",
     "rating": 0,
@@ -38098,12 +38098,12 @@
     "requires_wordpress": "",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/bosa-pharmacy/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-pharmacy/screenshot.png?ver=1.0.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-pharmacy/screenshot.png?ver=1.0.1",
     "homepage": "https://wordpress.org/themes/bosa-pharmacy/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/bosa-pharmacy.1.0.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/bosa-pharmacy.1.0.1.zip"
   },
   {
     "name": "Bosa Photograph",
@@ -38666,7 +38666,7 @@
   {
     "name": "Bosa Web Agency",
     "slug": "bosa-web-agency",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "author_name": "Bosa Themes",
     "author_url": "https://profiles.wordpress.org/bosathemes/",
     "rating": 0,
@@ -38674,12 +38674,12 @@
     "requires_wordpress": "",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/bosa-web-agency/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-web-agency/screenshot.png?ver=1.0.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-web-agency/screenshot.png?ver=1.0.1",
     "homepage": "https://wordpress.org/themes/bosa-web-agency/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/bosa-web-agency.1.0.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/bosa-web-agency.1.0.1.zip"
   },
   {
     "name": "Bosa Wedding",
@@ -48296,7 +48296,7 @@
   {
     "name": "CastNews",
     "slug": "castnews",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -48304,12 +48304,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/castnews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/castnews/screenshot.png?ver=1.0.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/castnews/screenshot.png?ver=1.0.2",
     "homepage": "https://wordpress.org/themes/castnews/",
     "template": "reviewnews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/castnews.1.0.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/castnews.1.0.2.zip"
   },
   {
     "name": "Castpress",
@@ -49286,7 +49286,7 @@
   {
     "name": "CelebNews",
     "slug": "celebnews",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -49294,12 +49294,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/celebnews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/celebnews/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/celebnews/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/celebnews/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/celebnews.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/celebnews.2.2.1.zip"
   },
   {
     "name": "Celebrate",
@@ -49520,7 +49520,7 @@
   {
     "name": "CentralNews",
     "slug": "centralnews",
-    "version": "3.2.1",
+    "version": "3.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -49528,12 +49528,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/centralnews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/centralnews/screenshot.png?ver=3.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/centralnews/screenshot.png?ver=3.2.2",
     "homepage": "https://wordpress.org/themes/centralnews/",
     "template": "morenews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/centralnews.3.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/centralnews.3.2.2.zip"
   },
   {
     "name": "Centrum",
@@ -51878,7 +51878,7 @@
   {
     "name": "ChromeBlog",
     "slug": "chromeblog",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -51886,17 +51886,17 @@
     "requires_wordpress": "",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/chromeblog/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/chromeblog/screenshot.png?ver=1.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/chromeblog/screenshot.png?ver=1.2.1",
     "homepage": "https://wordpress.org/themes/chromeblog/",
     "template": "chromenews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/chromeblog.1.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/chromeblog.1.2.1.zip"
   },
   {
     "name": "ChromeGrid",
     "slug": "chromegrid",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -51904,17 +51904,17 @@
     "requires_wordpress": "",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/chromegrid/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/chromegrid/screenshot.png?ver=1.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/chromegrid/screenshot.png?ver=1.2.1",
     "homepage": "https://wordpress.org/themes/chromegrid/",
     "template": "chromenews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/chromegrid.1.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/chromegrid.1.2.1.zip"
   },
   {
     "name": "ChromeMag",
     "slug": "chromemag",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -51922,12 +51922,12 @@
     "requires_wordpress": "",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/chromemag/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/chromemag/screenshot.png?ver=1.3.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/chromemag/screenshot.png?ver=1.3.1",
     "homepage": "https://wordpress.org/themes/chromemag/",
     "template": "chromenews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/chromemag.1.3.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/chromemag.1.3.1.zip"
   },
   {
     "name": "ChromeNews",
@@ -52472,7 +52472,7 @@
   {
     "name": "CircuitNews",
     "slug": "circuitnews",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -52480,12 +52480,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/circuitnews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/circuitnews/screenshot.png?ver=1.3.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/circuitnews/screenshot.png?ver=1.3.2",
     "homepage": "https://wordpress.org/themes/circuitnews/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/circuitnews.1.3.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/circuitnews.1.3.2.zip"
   },
   {
     "name": "Circumference Lite",
@@ -59204,7 +59204,7 @@
   {
     "name": "Construction Firm",
     "slug": "construction-firm",
-    "version": "9.7.6",
+    "version": "9.7.7",
     "author_name": "pewilliams",
     "author_url": "https://profiles.wordpress.org/pewilliams/",
     "rating": 100,
@@ -59212,12 +59212,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/construction-firm/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/construction-firm/screenshot.png?ver=9.7.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/construction-firm/screenshot.png?ver=9.7.7",
     "homepage": "https://wordpress.org/themes/construction-firm/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/construction-firm.9.7.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/construction-firm.9.7.7.zip"
   },
   {
     "name": "Construction Get",
@@ -60644,7 +60644,7 @@
   {
     "name": "ContrastNews",
     "slug": "contrastnews",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -60652,12 +60652,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/contrastnews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/contrastnews/screenshot.png?ver=1.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/contrastnews/screenshot.png?ver=1.2.1",
     "homepage": "https://wordpress.org/themes/contrastnews/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/contrastnews.1.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/contrastnews.1.2.1.zip"
   },
   {
     "name": "Contrax Lite",
@@ -61562,7 +61562,7 @@
   {
     "name": "CorpNews",
     "slug": "corpnews",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -61570,12 +61570,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/corpnews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/corpnews/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/corpnews/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/corpnews/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/corpnews.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/corpnews.2.2.1.zip"
   },
   {
     "name": "Corpo Digital",
@@ -63542,7 +63542,7 @@
   {
     "name": "CoverMag",
     "slug": "covermag",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -63550,12 +63550,12 @@
     "requires_wordpress": "",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/covermag/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/covermag/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/covermag/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/covermag/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/covermag.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/covermag.2.2.1.zip"
   },
   {
     "name": "CoverNews",
@@ -63578,7 +63578,7 @@
   {
     "name": "CoverStory",
     "slug": "coverstory",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -63586,12 +63586,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/coverstory/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/coverstory/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/coverstory/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/coverstory/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/coverstory.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/coverstory.2.2.1.zip"
   },
   {
     "name": "Covfefe",
@@ -67916,7 +67916,7 @@
   {
     "name": "Daily Newscast",
     "slug": "daily-newscast",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -67924,12 +67924,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/daily-newscast/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/daily-newscast/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/daily-newscast/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/daily-newscast/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/daily-newscast.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/daily-newscast.2.2.1.zip"
   },
   {
     "name": "Daily Newspaper",
@@ -70886,7 +70886,7 @@
   {
     "name": "Dental Insight",
     "slug": "dental-insight",
-    "version": "8.5.6",
+    "version": "8.5.7",
     "author_name": "pewilliams",
     "author_url": "https://profiles.wordpress.org/pewilliams/",
     "rating": 100,
@@ -70894,12 +70894,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/dental-insight/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/dental-insight/screenshot.png?ver=8.5.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/dental-insight/screenshot.png?ver=8.5.7",
     "homepage": "https://wordpress.org/themes/dental-insight/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/dental-insight.8.5.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/dental-insight.8.5.7.zip"
   },
   {
     "name": "Dentaris",
@@ -79778,7 +79778,7 @@
   {
     "name": "Education Insight",
     "slug": "education-insight",
-    "version": "10.2.6",
+    "version": "10.2.7",
     "author_name": "pewilliams",
     "author_url": "https://profiles.wordpress.org/pewilliams/",
     "rating": 0,
@@ -79786,12 +79786,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/education-insight/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/education-insight/screenshot.png?ver=10.2.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/education-insight/screenshot.png?ver=10.2.7",
     "homepage": "https://wordpress.org/themes/education-insight/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/education-insight.10.2.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/education-insight.10.2.7.zip"
   },
   {
     "name": "Education Institution",
@@ -82676,7 +82676,7 @@
   {
     "name": "EleNews",
     "slug": "elenews",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -82684,12 +82684,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/elenews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/elenews/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/elenews/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/elenews/",
     "template": "covernews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/elenews.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/elenews.2.2.1.zip"
   },
   {
     "name": "Eleto",
@@ -95870,7 +95870,7 @@
   {
     "name": "Fitness Insight",
     "slug": "fitness-insight",
-    "version": "9.1.6",
+    "version": "9.1.7",
     "author_name": "pewilliams",
     "author_url": "https://profiles.wordpress.org/pewilliams/",
     "rating": 0,
@@ -95878,12 +95878,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/fitness-insight/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/fitness-insight/screenshot.png?ver=9.1.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/fitness-insight/screenshot.png?ver=9.1.7",
     "homepage": "https://wordpress.org/themes/fitness-insight/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/fitness-insight.9.1.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/fitness-insight.9.1.7.zip"
   },
   {
     "name": "Fitness Instructor",
@@ -105122,7 +105122,7 @@
   {
     "name": "GamerNews",
     "slug": "gamernews",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 30,
@@ -105130,12 +105130,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/gamernews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/gamernews/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/gamernews/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/gamernews/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/gamernews.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/gamernews.2.2.1.zip"
   },
   {
     "name": "Gamers Hub",
@@ -106076,7 +106076,7 @@
   {
     "name": "General News",
     "slug": "general-news",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -106084,12 +106084,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/general-news/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/general-news/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/general-news/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/general-news/",
     "template": "morenews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/general-news.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/general-news.2.2.1.zip"
   },
   {
     "name": "GeneratePress",
@@ -106346,7 +106346,7 @@
   {
     "name": "Geschaft Business",
     "slug": "geschaft-business",
-    "version": "7.1.6",
+    "version": "7.1.7",
     "author_name": "pewilliams",
     "author_url": "https://profiles.wordpress.org/pewilliams/",
     "rating": 0,
@@ -106354,12 +106354,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/geschaft-business/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/geschaft-business/screenshot.png?ver=7.1.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/geschaft-business/screenshot.png?ver=7.1.7",
     "homepage": "https://wordpress.org/themes/geschaft-business/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/geschaft-business.7.1.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/geschaft-business.7.1.7.zip"
   },
   {
     "name": "Gesso by Block Styles",
@@ -107498,7 +107498,7 @@
   {
     "name": "GlobalNews",
     "slug": "globalnews",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -107506,12 +107506,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/globalnews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/globalnews/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/globalnews/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/globalnews/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/globalnews.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/globalnews.2.2.1.zip"
   },
   {
     "name": "GlobeJourney FSE",
@@ -117362,7 +117362,7 @@
   {
     "name": "HardNews",
     "slug": "hardnews",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 40,
@@ -117370,12 +117370,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/hardnews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/hardnews/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/hardnews/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/hardnews/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/hardnews.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/hardnews.2.2.1.zip"
   },
   {
     "name": "Hardpressed",
@@ -119774,7 +119774,7 @@
   {
     "name": "HighNews",
     "slug": "highnews",
-    "version": "2.1.1",
+    "version": "2.1.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -119782,12 +119782,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/highnews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/highnews/screenshot.png?ver=2.1.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/highnews/screenshot.png?ver=2.1.2",
     "homepage": "https://wordpress.org/themes/highnews/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/highnews.2.1.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/highnews.2.1.2.zip"
   },
   {
     "name": "Highriser",
@@ -123410,7 +123410,7 @@
   {
     "name": "HybridNews",
     "slug": "hybridnews",
-    "version": "2.3.0",
+    "version": "2.3.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -123418,12 +123418,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/hybridnews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/hybridnews/screenshot.png?ver=2.3.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/hybridnews/screenshot.png?ver=2.3.1",
     "homepage": "https://wordpress.org/themes/hybridnews/",
     "template": "covernews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/hybridnews.2.3.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/hybridnews.2.3.1.zip"
   },
   {
     "name": "Hypebiz",
@@ -153038,7 +153038,7 @@
   {
     "name": "Medical Care",
     "slug": "medical-care",
-    "version": "11.0.9",
+    "version": "11.1.0",
     "author_name": "pewilliams",
     "author_url": "https://profiles.wordpress.org/pewilliams/",
     "rating": 100,
@@ -153046,12 +153046,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/medical-care/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/medical-care/screenshot.png?ver=11.0.9",
+    "screenshot_url": "//ts.w.org/wp-content/themes/medical-care/screenshot.png?ver=11.1.0",
     "homepage": "https://wordpress.org/themes/medical-care/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/medical-care.11.0.9.zip"
+    "download_link": "https://downloads.wordpress.org/theme/medical-care.11.1.0.zip"
   },
   {
     "name": "Medical Care Unit",
@@ -161804,7 +161804,7 @@
   {
     "name": "MoreBlog",
     "slug": "moreblog",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -161812,17 +161812,17 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/moreblog/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/moreblog/screenshot.png?ver=2.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/moreblog/screenshot.png?ver=2.2.2",
     "homepage": "https://wordpress.org/themes/moreblog/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/moreblog.2.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/moreblog.2.2.2.zip"
   },
   {
     "name": "MoreMag",
     "slug": "moremag",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -161830,12 +161830,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/moremag/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/moremag/screenshot.png?ver=2.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/moremag/screenshot.png?ver=2.2.2",
     "homepage": "https://wordpress.org/themes/moremag/",
     "template": "morenews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/moremag.2.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/moremag.2.2.2.zip"
   },
   {
     "name": "MoreNews",
@@ -167225,8 +167225,8 @@
     "version": "1.0.1",
     "author_name": "Mikulas K",
     "author_url": "https://profiles.wordpress.org/mikulas-k/",
-    "rating": 0,
-    "num_ratings": 0,
+    "rating": 100,
+    "num_ratings": 1,
     "requires_wordpress": "",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/neonio/",
@@ -170084,7 +170084,7 @@
   {
     "name": "Newsback",
     "slug": "newsback",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -170092,12 +170092,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newsback/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsback/screenshot.png?ver=1.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsback/screenshot.png?ver=1.2.1",
     "homepage": "https://wordpress.org/themes/newsback/",
     "template": "covernews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsback.1.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsback.1.2.1.zip"
   },
   {
     "name": "NewsBe",
@@ -170426,7 +170426,7 @@
   {
     "name": "NewsCave",
     "slug": "newscave",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -170434,17 +170434,17 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newscave/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newscave/screenshot.png?ver=1.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newscave/screenshot.png?ver=1.2.1",
     "homepage": "https://wordpress.org/themes/newscave/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newscave.1.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newscave.1.2.1.zip"
   },
   {
     "name": "NewsCell",
     "slug": "newscell",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -170452,12 +170452,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newscell/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newscell/screenshot.png?ver=1.3.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newscell/screenshot.png?ver=1.3.2",
     "homepage": "https://wordpress.org/themes/newscell/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newscell.1.3.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newscell.1.3.2.zip"
   },
   {
     "name": "Newschannel",
@@ -170480,7 +170480,7 @@
   {
     "name": "NewsChrome",
     "slug": "newschrome",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -170488,17 +170488,17 @@
     "requires_wordpress": "",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newschrome/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newschrome/screenshot.png?ver=1.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newschrome/screenshot.png?ver=1.2.1",
     "homepage": "https://wordpress.org/themes/newschrome/",
     "template": "chromenews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newschrome.1.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newschrome.1.2.1.zip"
   },
   {
     "name": "NewsCircuit",
     "slug": "newscircuit",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -170506,12 +170506,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newscircuit/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newscircuit/screenshot.png?ver=2.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newscircuit/screenshot.png?ver=2.2.2",
     "homepage": "https://wordpress.org/themes/newscircuit/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newscircuit.2.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newscircuit.2.2.2.zip"
   },
   {
     "name": "Newsclip",
@@ -170534,7 +170534,7 @@
   {
     "name": "NewsCom",
     "slug": "newscom",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -170542,17 +170542,17 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newscom/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newscom/screenshot.png?ver=1.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newscom/screenshot.png?ver=1.2.1",
     "homepage": "https://wordpress.org/themes/newscom/",
     "template": "reviewnews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newscom.1.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newscom.1.2.1.zip"
   },
   {
     "name": "NewsContrast",
     "slug": "newscontrast",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -170560,12 +170560,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newscontrast/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newscontrast/screenshot.png?ver=1.1.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newscontrast/screenshot.png?ver=1.1.2",
     "homepage": "https://wordpress.org/themes/newscontrast/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newscontrast.1.1.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newscontrast.1.1.2.zip"
   },
   {
     "name": "Newscope",
@@ -170606,7 +170606,7 @@
   {
     "name": "NewsCorp",
     "slug": "newscorp",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -170614,17 +170614,17 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newscorp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newscorp/screenshot.png?ver=2.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newscorp/screenshot.png?ver=2.2.2",
     "homepage": "https://wordpress.org/themes/newscorp/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newscorp.2.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newscorp.2.2.2.zip"
   },
   {
     "name": "NewsCover",
     "slug": "newscover",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -170632,12 +170632,12 @@
     "requires_wordpress": "",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newscover/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newscover/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newscover/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/newscover/",
     "template": "covernews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newscover.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newscover.2.2.1.zip"
   },
   {
     "name": "Newscraft Blog",
@@ -170732,7 +170732,7 @@
   {
     "name": "NewsDay",
     "slug": "newsday",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -170740,12 +170740,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newsday/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsday/screenshot.png?ver=2.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsday/screenshot.png?ver=2.2.2",
     "homepage": "https://wordpress.org/themes/newsday/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsday.2.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsday.2.2.2.zip"
   },
   {
     "name": "NewsDot",
@@ -170948,7 +170948,7 @@
   {
     "name": "NewsGame",
     "slug": "newsgame",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -170956,17 +170956,17 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newsgame/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsgame/screenshot.png?ver=2.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsgame/screenshot.png?ver=2.2.2",
     "homepage": "https://wordpress.org/themes/newsgame/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsgame.2.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsgame.2.2.2.zip"
   },
   {
     "name": "NewsGate",
     "slug": "newsgate",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -170974,12 +170974,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newsgate/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsgate/screenshot.png?ver=1.1.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsgate/screenshot.png?ver=1.1.2",
     "homepage": "https://wordpress.org/themes/newsgate/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsgate.1.1.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsgate.1.1.2.zip"
   },
   {
     "name": "Newsgem",
@@ -171146,7 +171146,7 @@
   {
     "name": "Newsical",
     "slug": "newsical",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -171154,12 +171154,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newsical/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsical/screenshot.png?ver=2.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsical/screenshot.png?ver=2.2.2",
     "homepage": "https://wordpress.org/themes/newsical/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsical.2.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsical.2.2.2.zip"
   },
   {
     "name": "Newsier",
@@ -171308,7 +171308,7 @@
   {
     "name": "NewsLight",
     "slug": "newslight",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -171316,12 +171316,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newslight/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newslight/screenshot.png?ver=2.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newslight/screenshot.png?ver=2.2.2",
     "homepage": "https://wordpress.org/themes/newslight/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newslight.2.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newslight.2.2.2.zip"
   },
   {
     "name": "Newsliner",
@@ -171704,7 +171704,7 @@
   {
     "name": "Newsment",
     "slug": "newsment",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -171712,12 +171712,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newsment/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsment/screenshot.png?ver=1.3.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsment/screenshot.png?ver=1.3.1",
     "homepage": "https://wordpress.org/themes/newsment/",
     "template": "covernews",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsment.1.3.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsment.1.3.1.zip"
   },
   {
     "name": "Newsmin",
@@ -171758,7 +171758,7 @@
   {
     "name": "NewsMore",
     "slug": "newsmore",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -171766,12 +171766,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newsmore/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsmore/screenshot.png?ver=2.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsmore/screenshot.png?ver=2.2.2",
     "homepage": "https://wordpress.org/themes/newsmore/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsmore.2.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsmore.2.2.2.zip"
   },
   {
     "name": "NewsMunch",
@@ -172586,7 +172586,7 @@
   {
     "name": "NewsPlace",
     "slug": "newsplace",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -172594,17 +172594,17 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newsplace/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsplace/screenshot.png?ver=2.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsplace/screenshot.png?ver=2.2.2",
     "homepage": "https://wordpress.org/themes/newsplace/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsplace.2.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsplace.2.2.2.zip"
   },
   {
     "name": "Newsport",
     "slug": "newsport",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 90,
@@ -172612,12 +172612,12 @@
     "requires_wordpress": "",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newsport/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsport/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsport/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/newsport/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsport.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsport.2.2.1.zip"
   },
   {
     "name": "Newsportal Magazine",
@@ -172730,7 +172730,7 @@
   {
     "name": "NewsQuare",
     "slug": "newsquare",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -172738,17 +172738,17 @@
     "requires_wordpress": "",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newsquare/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsquare/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsquare/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/newsquare/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsquare.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsquare.2.2.1.zip"
   },
   {
     "name": "NewsReview",
     "slug": "newsreview",
-    "version": "1.2.1",
+    "version": "1.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 100,
@@ -172756,12 +172756,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/newsreview/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsreview/screenshot.png?ver=1.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsreview/screenshot.png?ver=1.2.2",
     "homepage": "https://wordpress.org/themes/newsreview/",
     "template": "reviewnews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsreview.1.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsreview.1.2.2.zip"
   },
   {
     "name": "Newsroom Elementor",
@@ -173162,7 +173162,7 @@
   {
     "name": "NewsWords",
     "slug": "newswords",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -173170,12 +173170,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/newswords/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newswords/screenshot.png?ver=2.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newswords/screenshot.png?ver=2.2.1",
     "homepage": "https://wordpress.org/themes/newswords/",
     "template": "covernews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newswords.2.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newswords.2.2.1.zip"
   },
   {
     "name": "Newsworthy",
@@ -179588,7 +179588,7 @@
   {
     "name": "One Login Business",
     "slug": "one-login-business",
-    "version": "5.5.7",
+    "version": "5.5.8",
     "author_name": "pewilliams",
     "author_url": "https://profiles.wordpress.org/pewilliams/",
     "rating": 0,
@@ -179596,12 +179596,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/one-login-business/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/one-login-business/screenshot.png?ver=5.5.7",
+    "screenshot_url": "//ts.w.org/wp-content/themes/one-login-business/screenshot.png?ver=5.5.8",
     "homepage": "https://wordpress.org/themes/one-login-business/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/one-login-business.5.5.7.zip"
+    "download_link": "https://downloads.wordpress.org/theme/one-login-business.5.5.8.zip"
   },
   {
     "name": "One Newspaper",
@@ -182360,7 +182360,7 @@
   {
     "name": "Organic Farm",
     "slug": "organic-farm",
-    "version": "4.0.7",
+    "version": "4.0.8",
     "author_name": "pewilliams",
     "author_url": "https://profiles.wordpress.org/pewilliams/",
     "rating": 100,
@@ -182368,12 +182368,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/organic-farm/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/organic-farm/screenshot.png?ver=4.0.7",
+    "screenshot_url": "//ts.w.org/wp-content/themes/organic-farm/screenshot.png?ver=4.0.8",
     "homepage": "https://wordpress.org/themes/organic-farm/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/organic-farm.4.0.7.zip"
+    "download_link": "https://downloads.wordpress.org/theme/organic-farm.4.0.8.zip"
   },
   {
     "name": "Organic Gardening",
@@ -183656,7 +183656,7 @@
   {
     "name": "Ovation Blog",
     "slug": "ovation-blog",
-    "version": "9.4.7",
+    "version": "9.4.8",
     "author_name": "pewilliams",
     "author_url": "https://profiles.wordpress.org/pewilliams/",
     "rating": 0,
@@ -183664,12 +183664,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/ovation-blog/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/ovation-blog/screenshot.png?ver=9.4.7",
+    "screenshot_url": "//ts.w.org/wp-content/themes/ovation-blog/screenshot.png?ver=9.4.8",
     "homepage": "https://wordpress.org/themes/ovation-blog/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/ovation-blog.9.4.7.zip"
+    "download_link": "https://downloads.wordpress.org/theme/ovation-blog.9.4.8.zip"
   },
   {
     "name": "Ovation Bookstore",
@@ -189416,7 +189416,7 @@
   {
     "name": "Phlox",
     "slug": "phlox",
-    "version": "2.17.22",
+    "version": "2.17.23",
     "author_name": "averta",
     "author_url": "https://profiles.wordpress.org/averta/",
     "rating": 96,
@@ -189424,12 +189424,12 @@
     "requires_wordpress": "",
     "requires_php": "7.0",
     "preview_url": "https://wp-themes.com/phlox/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/phlox/screenshot.png?ver=2.17.22",
+    "screenshot_url": "//ts.w.org/wp-content/themes/phlox/screenshot.png?ver=2.17.23",
     "homepage": "https://wordpress.org/themes/phlox/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/phlox.2.17.22.zip"
+    "download_link": "https://downloads.wordpress.org/theme/phlox.2.17.23.zip"
   },
   {
     "name": "Pho",
@@ -205902,6 +205902,24 @@
     "download_link": "https://downloads.wordpress.org/theme/remote.1.1.6.zip"
   },
   {
+    "name": "Remote Jobs",
+    "slug": "remote-jobs",
+    "version": "1.0.1",
+    "author_name": "SwishFolio",
+    "author_url": "https://profiles.wordpress.org/afrothemes/",
+    "rating": 0,
+    "num_ratings": 0,
+    "requires_wordpress": "6.7",
+    "requires_php": "7.4",
+    "preview_url": "https://wp-themes.com/remote-jobs/",
+    "screenshot_url": "//ts.w.org/wp-content/themes/remote-jobs/screenshot.png?ver=1.0.1",
+    "homepage": "https://wordpress.org/themes/remote-jobs/",
+    "template": "",
+    "is_commercial": false,
+    "is_community": false,
+    "download_link": "https://downloads.wordpress.org/theme/remote-jobs.1.0.1.zip"
+  },
+  {
     "name": "Remote Startup Solutions",
     "slug": "remote-startup-solutions",
     "version": "4.5",
@@ -207038,7 +207056,7 @@
   {
     "name": "Responsive Blogger",
     "slug": "responsive-blogger",
-    "version": "7.9.4",
+    "version": "7.9.5",
     "author_name": "pewilliams",
     "author_url": "https://profiles.wordpress.org/pewilliams/",
     "rating": 0,
@@ -207046,12 +207064,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/responsive-blogger/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/responsive-blogger/screenshot.png?ver=7.9.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/responsive-blogger/screenshot.png?ver=7.9.5",
     "homepage": "https://wordpress.org/themes/responsive-blogger/",
     "template": "ovation-blog",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/responsive-blogger.7.9.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/responsive-blogger.7.9.5.zip"
   },
   {
     "name": "Responsive Brix",
@@ -208640,7 +208658,7 @@
   {
     "name": "ReviewMag",
     "slug": "reviewmag",
-    "version": "1.2.1",
+    "version": "1.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -208648,12 +208666,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/reviewmag/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/reviewmag/screenshot.png?ver=1.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/reviewmag/screenshot.png?ver=1.2.2",
     "homepage": "https://wordpress.org/themes/reviewmag/",
     "template": "reviewnews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/reviewmag.1.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/reviewmag.1.2.2.zip"
   },
   {
     "name": "ReviewNews",
@@ -222212,7 +222230,7 @@
   {
     "name": "SideNews",
     "slug": "sidenews",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "author_name": "AF themes",
     "author_url": "https://profiles.wordpress.org/afthemes/",
     "rating": 0,
@@ -222220,12 +222238,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.0",
     "preview_url": "https://wp-themes.com/sidenews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/sidenews/screenshot.png?ver=2.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/sidenews/screenshot.png?ver=2.2.2",
     "homepage": "https://wordpress.org/themes/sidenews/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/sidenews.2.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/sidenews.2.2.2.zip"
   },
   {
     "name": "Sidon",
@@ -223958,7 +223976,7 @@
   {
     "name": "SimpleHomepage",
     "slug": "simplehomepage",
-    "version": "8.3.1",
+    "version": "8.5",
     "author_name": "Irvirty",
     "author_url": "https://profiles.wordpress.org/irvirty/",
     "rating": 0,
@@ -223966,12 +223984,12 @@
     "requires_wordpress": "",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/simplehomepage/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/simplehomepage/screenshot.png?ver=8.3.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/simplehomepage/screenshot.png?ver=8.5",
     "homepage": "https://wordpress.org/themes/simplehomepage/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/simplehomepage.8.3.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/simplehomepage.8.5.zip"
   },
   {
     "name": "simpleisbest",
@@ -237330,6 +237348,24 @@
     "download_link": "https://downloads.wordpress.org/theme/storypress.1.0.4.zip"
   },
   {
+    "name": "StoryRealty",
+    "slug": "storyrealty",
+    "version": "1.0.2",
+    "author_name": "Bikram",
+    "author_url": "https://profiles.wordpress.org/bikram_sth/",
+    "rating": 0,
+    "num_ratings": 0,
+    "requires_wordpress": "6.0",
+    "requires_php": "7.4",
+    "preview_url": "https://wp-themes.com/storyrealty/",
+    "screenshot_url": "//ts.w.org/wp-content/themes/storyrealty/screenshot.png?ver=1.0.2",
+    "homepage": "https://wordpress.org/themes/storyrealty/",
+    "template": "",
+    "is_commercial": false,
+    "is_community": false,
+    "download_link": "https://downloads.wordpress.org/theme/storyrealty.1.0.2.zip"
+  },
+  {
     "name": "StorySaga",
     "slug": "storysaga",
     "version": "1.0.0",
@@ -248906,7 +248942,7 @@
   {
     "name": "Toocheke",
     "slug": "toocheke",
-    "version": "1.2.30",
+    "version": "1.2.31",
     "author_name": "Leetoo",
     "author_url": "https://profiles.wordpress.org/toocheke/",
     "rating": 100,
@@ -248914,12 +248950,12 @@
     "requires_wordpress": "",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/toocheke/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/toocheke/screenshot.png?ver=1.2.30",
+    "screenshot_url": "//ts.w.org/wp-content/themes/toocheke/screenshot.png?ver=1.2.31",
     "homepage": "https://wordpress.org/themes/toocheke/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/toocheke.1.2.30.zip"
+    "download_link": "https://downloads.wordpress.org/theme/toocheke.1.2.31.zip"
   },
   {
     "name": "ToomMorel Lite",
@@ -249284,7 +249320,7 @@
   {
     "name": "Total",
     "slug": "total",
-    "version": "2.4.3",
+    "version": "2.4.4",
     "author_name": "hashthemes",
     "author_url": "https://profiles.wordpress.org/hashthemes/",
     "rating": 96,
@@ -249292,12 +249328,12 @@
     "requires_wordpress": "",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/total/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/total/screenshot.jpg?ver=2.4.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/total/screenshot.jpg?ver=2.4.4",
     "homepage": "https://wordpress.org/themes/total/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/total.2.4.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/total.2.4.4.zip"
   },
   {
     "name": "Totally",
@@ -259832,7 +259868,7 @@
   {
     "name": "Verba",
     "slug": "verba",
-    "version": "1.4.17",
+    "version": "1.4.18",
     "author_name": "jkdevstudio",
     "author_url": "https://profiles.wordpress.org/jkdevstudio/",
     "rating": 0,
@@ -259840,12 +259876,12 @@
     "requires_wordpress": "7.0",
     "requires_php": "8.1",
     "preview_url": "https://wp-themes.com/verba/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/verba/screenshot.png?ver=1.4.17",
+    "screenshot_url": "//ts.w.org/wp-content/themes/verba/screenshot.png?ver=1.4.18",
     "homepage": "https://wordpress.org/themes/verba/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/verba.1.4.17.zip"
+    "download_link": "https://downloads.wordpress.org/theme/verba.1.4.18.zip"
   },
   {
     "name": "Verbosa",
