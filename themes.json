@@ -30044,7 +30044,7 @@
   {
     "name": "BlogArise",
     "slug": "blogarise",
-    "version": "1.8.9",
+    "version": "1.9.0",
     "author_name": "themeansar",
     "author_url": "https://profiles.wordpress.org/themeansar/",
     "rating": 94,
@@ -30052,12 +30052,12 @@
     "requires_wordpress": "6.0",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/blogarise/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/blogarise/screenshot.jpg?ver=1.8.9",
+    "screenshot_url": "//ts.w.org/wp-content/themes/blogarise/screenshot.jpg?ver=1.9.0",
     "homepage": "https://wordpress.org/themes/blogarise/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/blogarise.1.8.9.zip"
+    "download_link": "https://downloads.wordpress.org/theme/blogarise.1.9.0.zip"
   },
   {
     "name": "Blogasm",
@@ -30440,7 +30440,7 @@
   {
     "name": "BlogData",
     "slug": "blogdata",
-    "version": "2.0.6",
+    "version": "2.0.7",
     "author_name": "themeansar",
     "author_url": "https://profiles.wordpress.org/themeansar/",
     "rating": 100,
@@ -30448,12 +30448,12 @@
     "requires_wordpress": "6.0",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/blogdata/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/blogdata/screenshot.jpg?ver=2.0.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/blogdata/screenshot.jpg?ver=2.0.7",
     "homepage": "https://wordpress.org/themes/blogdata/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/blogdata.2.0.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/blogdata.2.0.7.zip"
   },
   {
     "name": "Blogdot",
@@ -33356,7 +33356,7 @@
   {
     "name": "Blogus",
     "slug": "blogus",
-    "version": "3.2.4",
+    "version": "3.2.5",
     "author_name": "themeansar",
     "author_url": "https://profiles.wordpress.org/themeansar/",
     "rating": 90,
@@ -33364,12 +33364,12 @@
     "requires_wordpress": "6.0",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/blogus/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/blogus/screenshot.jpg?ver=3.2.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/blogus/screenshot.jpg?ver=3.2.5",
     "homepage": "https://wordpress.org/themes/blogus/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/blogus.3.2.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/blogus.3.2.5.zip"
   },
   {
     "name": "Bloguten",
@@ -33586,6 +33586,24 @@
     "is_commercial": false,
     "is_community": false,
     "download_link": "https://downloads.wordpress.org/theme/blogwp.1.0.4.zip"
+  },
+  {
+    "name": "BlogWPS",
+    "slug": "blogwps",
+    "version": "1.0.6",
+    "author_name": "wpSyncro",
+    "author_url": "https://profiles.wordpress.org/shwaponb0/",
+    "rating": 0,
+    "num_ratings": 0,
+    "requires_wordpress": "6.6",
+    "requires_php": "7.4",
+    "preview_url": "https://wp-themes.com/blogwps/",
+    "screenshot_url": "//ts.w.org/wp-content/themes/blogwps/screenshot.png?ver=1.0.6",
+    "homepage": "https://wordpress.org/themes/blogwps/",
+    "template": "",
+    "is_commercial": false,
+    "is_community": false,
+    "download_link": "https://downloads.wordpress.org/theme/blogwps.1.0.6.zip"
   },
   {
     "name": "Blogx Blocks",
@@ -63036,6 +63054,24 @@
     "download_link": "https://downloads.wordpress.org/theme/cosmobit.2.0.97.zip"
   },
   {
+    "name": "CosmoCalm FSE",
+    "slug": "cosmocalm-fse",
+    "version": "1.2",
+    "author_name": "gracethemes",
+    "author_url": "https://profiles.wordpress.org/gracethemes/",
+    "rating": 0,
+    "num_ratings": 0,
+    "requires_wordpress": "",
+    "requires_php": "5.6",
+    "preview_url": "https://wp-themes.com/cosmocalm-fse/",
+    "screenshot_url": "//ts.w.org/wp-content/themes/cosmocalm-fse/screenshot.png?ver=1.2",
+    "homepage": "https://wordpress.org/themes/cosmocalm-fse/",
+    "template": "",
+    "is_commercial": false,
+    "is_community": false,
+    "download_link": "https://downloads.wordpress.org/theme/cosmocalm-fse.1.2.zip"
+  },
+  {
     "name": "CosmosWP",
     "slug": "cosmoswp",
     "version": "3.0.3",
@@ -88094,7 +88130,7 @@
   {
     "name": "evolve",
     "slug": "evolve",
-    "version": "4.3.10",
+    "version": "4.3.12",
     "author_name": "Evgeny Viner",
     "author_url": "https://profiles.wordpress.org/evgenyviner/",
     "rating": 88,
@@ -88102,12 +88138,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.0",
     "preview_url": "https://wp-themes.com/evolve/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/evolve/screenshot.png?ver=4.3.10",
+    "screenshot_url": "//ts.w.org/wp-content/themes/evolve/screenshot.png?ver=4.3.12",
     "homepage": "https://wordpress.org/themes/evolve/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/evolve.4.3.10.zip"
+    "download_link": "https://downloads.wordpress.org/theme/evolve.4.3.12.zip"
   },
   {
     "name": "EVSE Charging Dock",
@@ -97632,6 +97668,24 @@
     "download_link": "https://downloads.wordpress.org/theme/flight-booking.8.0.2.zip"
   },
   {
+    "name": "Flight Travel Booking",
+    "slug": "flight-travel-booking",
+    "version": "1.0.1",
+    "author_name": "WP Radiant",
+    "author_url": "https://profiles.wordpress.org/wpradiant/",
+    "rating": 0,
+    "num_ratings": 0,
+    "requires_wordpress": "6.0",
+    "requires_php": "7.2",
+    "preview_url": "https://wp-themes.com/flight-travel-booking/",
+    "screenshot_url": "//ts.w.org/wp-content/themes/flight-travel-booking/screenshot.png?ver=1.0.1",
+    "homepage": "https://wordpress.org/themes/flight-travel-booking/",
+    "template": "",
+    "is_commercial": false,
+    "is_community": false,
+    "download_link": "https://downloads.wordpress.org/theme/flight-travel-booking.1.0.1.zip"
+  },
+  {
     "name": "Flint",
     "slug": "flint",
     "version": "1.6.1",
@@ -104742,6 +104796,24 @@
     "download_link": "https://downloads.wordpress.org/theme/fvegan.1.5.2.zip"
   },
   {
+    "name": "FWP Sobremesa",
+    "slug": "fwp-sobremesa",
+    "version": "0.2.3",
+    "author_name": "fwp",
+    "author_url": "https://profiles.wordpress.org/farowp/",
+    "rating": 0,
+    "num_ratings": 0,
+    "requires_wordpress": "6.6",
+    "requires_php": "8.1",
+    "preview_url": "https://wp-themes.com/fwp-sobremesa/",
+    "screenshot_url": "//ts.w.org/wp-content/themes/fwp-sobremesa/screenshot.png?ver=0.2.3",
+    "homepage": "https://wordpress.org/themes/fwp-sobremesa/",
+    "template": "",
+    "is_commercial": false,
+    "is_community": false,
+    "download_link": "https://downloads.wordpress.org/theme/fwp-sobremesa.0.2.3.zip"
+  },
+  {
     "name": "fyeah",
     "slug": "fyeah",
     "version": "1.5.0",
@@ -109316,20 +109388,20 @@
   {
     "name": "Grabber",
     "slug": "grabber",
-    "version": "1.5",
+    "version": "2.0.0",
     "author_name": "InsertCart",
     "author_url": "https://profiles.wordpress.org/sandy786/",
     "rating": 0,
     "num_ratings": 0,
-    "requires_wordpress": "6.3",
+    "requires_wordpress": "6.6",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/grabber/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/grabber/screenshot.png?ver=1.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/grabber/screenshot.jpg?ver=2.0.0",
     "homepage": "https://wordpress.org/themes/grabber/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/grabber.1.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/grabber.2.0.0.zip"
   },
   {
     "name": "Grace",
@@ -119126,7 +119198,7 @@
   {
     "name": "Hemingway",
     "slug": "hemingway",
-    "version": "2.3.4",
+    "version": "2.3.5",
     "author_name": "Anders Norén",
     "author_url": "https://profiles.wordpress.org/anlino/",
     "rating": 92,
@@ -119134,12 +119206,12 @@
     "requires_wordpress": "4.5",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/hemingway/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/hemingway/screenshot.jpg?ver=2.3.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/hemingway/screenshot.jpg?ver=2.3.5",
     "homepage": "https://wordpress.org/themes/hemingway/",
     "template": "",
     "is_commercial": false,
     "is_community": true,
-    "download_link": "https://downloads.wordpress.org/theme/hemingway.2.3.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/hemingway.2.3.5.zip"
   },
   {
     "name": "Hendrix",
@@ -173072,7 +173144,7 @@
   {
     "name": "Newsup",
     "slug": "newsup",
-    "version": "5.7.4",
+    "version": "5.7.5",
     "author_name": "themeansar",
     "author_url": "https://profiles.wordpress.org/themeansar/",
     "rating": 96,
@@ -173080,12 +173152,12 @@
     "requires_wordpress": "6.0",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/newsup/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsup/screenshot.jpg?ver=5.7.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsup/screenshot.jpg?ver=5.7.5",
     "homepage": "https://wordpress.org/themes/newsup/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsup.5.7.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsup.5.7.5.zip"
   },
   {
     "name": "Newsus Elementor",
@@ -175686,7 +175758,7 @@
     "author_name": "Anders Norén",
     "author_url": "https://profiles.wordpress.org/anlino/",
     "rating": 100,
-    "num_ratings": 1,
+    "num_ratings": 2,
     "requires_wordpress": "6.4",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/norrsken/",
@@ -184610,7 +184682,7 @@
   {
     "name": "Page Builder Framework",
     "slug": "page-builder-framework",
-    "version": "2.13",
+    "version": "2.13.1",
     "author_name": "David Vongries",
     "author_url": "https://profiles.wordpress.org/davidvongries/",
     "rating": 98,
@@ -184618,12 +184690,12 @@
     "requires_wordpress": "6.6",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/page-builder-framework/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/page-builder-framework/screenshot.jpg?ver=2.13",
+    "screenshot_url": "//ts.w.org/wp-content/themes/page-builder-framework/screenshot.jpg?ver=2.13.1",
     "homepage": "https://wordpress.org/themes/page-builder-framework/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/page-builder-framework.2.13.zip"
+    "download_link": "https://downloads.wordpress.org/theme/page-builder-framework.2.13.1.zip"
   },
   {
     "name": "page-shippou",
@@ -213570,6 +213642,24 @@
     "download_link": "https://downloads.wordpress.org/theme/savona-minimal.1.0.5.zip"
   },
   {
+    "name": "Savor",
+    "slug": "savor",
+    "version": "1.0.2",
+    "author_name": "Web Integrate",
+    "author_url": "https://profiles.wordpress.org/webint/",
+    "rating": 0,
+    "num_ratings": 0,
+    "requires_wordpress": "6.6",
+    "requires_php": "7.4",
+    "preview_url": "https://wp-themes.com/savor/",
+    "screenshot_url": "//ts.w.org/wp-content/themes/savor/screenshot.png?ver=1.0.2",
+    "homepage": "https://wordpress.org/themes/savor/",
+    "template": "",
+    "is_commercial": false,
+    "is_community": false,
+    "download_link": "https://downloads.wordpress.org/theme/savor.1.0.2.zip"
+  },
+  {
     "name": "Savora",
     "slug": "savora",
     "version": "1.0.5",
@@ -223976,7 +224066,7 @@
   {
     "name": "SimpleHomepage",
     "slug": "simplehomepage",
-    "version": "8.5",
+    "version": "8.7",
     "author_name": "Irvirty",
     "author_url": "https://profiles.wordpress.org/irvirty/",
     "rating": 0,
@@ -223984,12 +224074,12 @@
     "requires_wordpress": "",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/simplehomepage/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/simplehomepage/screenshot.png?ver=8.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/simplehomepage/screenshot.png?ver=8.7",
     "homepage": "https://wordpress.org/themes/simplehomepage/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/simplehomepage.8.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/simplehomepage.8.7.zip"
   },
   {
     "name": "simpleisbest",
@@ -228170,7 +228260,7 @@
   {
     "name": "Sliding Door",
     "slug": "sliding-door",
-    "version": "3.9",
+    "version": "3.12",
     "author_name": "wayneconnor",
     "author_url": "https://profiles.wordpress.org/wayneconnor/",
     "rating": 78,
@@ -228178,12 +228268,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/sliding-door/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/sliding-door/screenshot.png?ver=3.9",
+    "screenshot_url": "//ts.w.org/wp-content/themes/sliding-door/screenshot.png?ver=3.12",
     "homepage": "https://wordpress.org/themes/sliding-door/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/sliding-door.3.9.zip"
+    "download_link": "https://downloads.wordpress.org/theme/sliding-door.3.12.zip"
   },
   {
     "name": "slight",
@@ -259616,7 +259706,7 @@
   {
     "name": "Vendix",
     "slug": "vendix",
-    "version": "1.1.1",
+    "version": "2.0.0",
     "author_name": "arnsmart",
     "author_url": "https://profiles.wordpress.org/arnsmart/",
     "rating": 0,
@@ -259624,12 +259714,12 @@
     "requires_wordpress": "6.6",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/vendix/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/vendix/screenshot.jpg?ver=1.1.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/vendix/screenshot.jpg?ver=2.0.0",
     "homepage": "https://wordpress.org/themes/vendix/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/vendix.1.1.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/vendix.2.0.0.zip"
   },
   {
     "name": "VendorFuel",
@@ -262625,8 +262715,8 @@
     "version": "1.0.12",
     "author_name": "Automattic",
     "author_url": "https://profiles.wordpress.org/automattic/",
-    "rating": 0,
-    "num_ratings": 0,
+    "rating": 100,
+    "num_ratings": 1,
     "requires_wordpress": "5.9",
     "requires_php": "5.7",
     "preview_url": "https://wp-themes.com/vivre/",
