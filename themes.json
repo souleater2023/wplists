@@ -4754,7 +4754,7 @@
   {
     "name": "AgencyGrove",
     "slug": "agencygrove",
-    "version": "2.5",
+    "version": "2.6",
     "author_name": "Themegrovewp",
     "author_url": "https://profiles.wordpress.org/themegrove/",
     "rating": 100,
@@ -4762,12 +4762,12 @@
     "requires_wordpress": "6.5",
     "requires_php": "7.0",
     "preview_url": "https://wp-themes.com/agencygrove/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/agencygrove/screenshot.png?ver=2.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/agencygrove/screenshot.png?ver=2.6",
     "homepage": "https://wordpress.org/themes/agencygrove/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/agencygrove.2.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/agencygrove.2.6.zip"
   },
   {
     "name": "AgencyGrove Dark",
@@ -9326,7 +9326,7 @@
   {
     "name": "Animal Pet Shop",
     "slug": "animal-pet-shop",
-    "version": "0.7.3",
+    "version": "0.7.5",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 70,
@@ -9334,12 +9334,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/animal-pet-shop/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/animal-pet-shop/screenshot.png?ver=0.7.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/animal-pet-shop/screenshot.png?ver=0.7.5",
     "homepage": "https://wordpress.org/themes/animal-pet-shop/",
     "template": "pet-care-zone",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/animal-pet-shop.0.7.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/animal-pet-shop.0.7.5.zip"
   },
   {
     "name": "Animal Pet Store",
@@ -11522,7 +11522,7 @@
   {
     "name": "Architect Engineer",
     "slug": "architect-engineer",
-    "version": "3.0",
+    "version": "3.2",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -11530,12 +11530,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/architect-engineer/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/architect-engineer/screenshot.png?ver=3.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/architect-engineer/screenshot.png?ver=3.2",
     "homepage": "https://wordpress.org/themes/architect-engineer/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/architect-engineer.3.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/architect-engineer.3.2.zip"
   },
   {
     "name": "Architect House",
@@ -13574,20 +13574,20 @@
   {
     "name": "Ascent",
     "slug": "ascent",
-    "version": "3.8.9",
+    "version": "3.9.0",
     "author_name": "Pitabas",
     "author_url": "https://profiles.wordpress.org/pitabas106/",
     "rating": 96,
     "num_ratings": 23,
-    "requires_wordpress": "",
-    "requires_php": "5.0",
+    "requires_wordpress": "5.2",
+    "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/ascent/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/ascent/screenshot.png?ver=3.8.9",
+    "screenshot_url": "//ts.w.org/wp-content/themes/ascent/screenshot.png?ver=3.9.0",
     "homepage": "https://wordpress.org/themes/ascent/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/ascent.3.8.9.zip"
+    "download_link": "https://downloads.wordpress.org/theme/ascent.3.9.0.zip"
   },
   {
     "name": "Ascetica",
@@ -20000,7 +20000,7 @@
   {
     "name": "Barista Coffee Shop",
     "slug": "barista-coffee-shop",
-    "version": "2.5.6",
+    "version": "2.5.8",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -20008,12 +20008,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/barista-coffee-shop/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/barista-coffee-shop/screenshot.png?ver=2.5.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/barista-coffee-shop/screenshot.png?ver=2.5.8",
     "homepage": "https://wordpress.org/themes/barista-coffee-shop/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/barista-coffee-shop.2.5.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/barista-coffee-shop.2.5.8.zip"
   },
   {
     "name": "Baristo",
@@ -28154,20 +28154,20 @@
   {
     "name": "BlockSpare",
     "slug": "blockspare",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "author_name": "BlockSpare",
     "author_url": "https://profiles.wordpress.org/blockspare/",
     "rating": 0,
     "num_ratings": 0,
     "requires_wordpress": "5.0",
-    "requires_php": "5.0",
+    "requires_php": "7.0",
     "preview_url": "https://wp-themes.com/blockspare/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/blockspare/screenshot.png?ver=1.1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/blockspare/screenshot.png?ver=1.1.1",
     "homepage": "https://wordpress.org/themes/blockspare/",
     "template": "newspare",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/blockspare.1.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/blockspare.1.1.1.zip"
   },
   {
     "name": "Blockst",
@@ -36380,7 +36380,7 @@
   {
     "name": "Book Publisher",
     "slug": "book-publisher",
-    "version": "0.6.8",
+    "version": "0.6.10",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -36388,12 +36388,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/book-publisher/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/book-publisher/screenshot.png?ver=0.6.8",
+    "screenshot_url": "//ts.w.org/wp-content/themes/book-publisher/screenshot.png?ver=0.6.10",
     "homepage": "https://wordpress.org/themes/book-publisher/",
     "template": "digital-books",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/book-publisher.0.6.8.zip"
+    "download_link": "https://downloads.wordpress.org/theme/book-publisher.0.6.10.zip"
   },
   {
     "name": "Book Publisher Agency",
@@ -36830,7 +36830,7 @@
   {
     "name": "Bootstrap Basic",
     "slug": "bootstrap-basic",
-    "version": "1.3.9",
+    "version": "1.3.10",
     "author_name": "vee",
     "author_url": "https://profiles.wordpress.org/okvee/",
     "rating": 100,
@@ -36838,12 +36838,12 @@
     "requires_wordpress": "4.0",
     "requires_php": "5.4",
     "preview_url": "https://wp-themes.com/bootstrap-basic/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/bootstrap-basic/screenshot.png?ver=1.3.9",
+    "screenshot_url": "//ts.w.org/wp-content/themes/bootstrap-basic/screenshot.png?ver=1.3.10",
     "homepage": "https://wordpress.org/themes/bootstrap-basic/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/bootstrap-basic.1.3.9.zip"
+    "download_link": "https://downloads.wordpress.org/theme/bootstrap-basic.1.3.10.zip"
   },
   {
     "name": "Bootstrap Basic4",
@@ -43814,7 +43814,7 @@
   {
     "name": "Business Lawyer Firm",
     "slug": "business-lawyer-firm",
-    "version": "0.7.7",
+    "version": "0.7.9",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -43822,12 +43822,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/business-lawyer-firm/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/business-lawyer-firm/screenshot.png?ver=0.7.7",
+    "screenshot_url": "//ts.w.org/wp-content/themes/business-lawyer-firm/screenshot.png?ver=0.7.9",
     "homepage": "https://wordpress.org/themes/business-lawyer-firm/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/business-lawyer-firm.0.7.7.zip"
+    "download_link": "https://downloads.wordpress.org/theme/business-lawyer-firm.0.7.9.zip"
   },
   {
     "name": "Business Leader",
@@ -46460,7 +46460,7 @@
   {
     "name": "Cake Shop Bakery",
     "slug": "cake-shop-bakery",
-    "version": "2.5.6",
+    "version": "2.5.8",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -46468,12 +46468,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/cake-shop-bakery/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/cake-shop-bakery/screenshot.png?ver=2.5.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/cake-shop-bakery/screenshot.png?ver=2.5.8",
     "homepage": "https://wordpress.org/themes/cake-shop-bakery/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/cake-shop-bakery.2.5.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/cake-shop-bakery.2.5.8.zip"
   },
   {
     "name": "Cakely",
@@ -51104,7 +51104,7 @@
   {
     "name": "Charity Zone",
     "slug": "charity-zone",
-    "version": "1.2.0",
+    "version": "1.2.2",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -51112,12 +51112,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/charity-zone/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/charity-zone/screenshot.png?ver=1.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/charity-zone/screenshot.png?ver=1.2.2",
     "homepage": "https://wordpress.org/themes/charity-zone/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/charity-zone.1.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/charity-zone.1.2.2.zip"
   },
   {
     "name": "Charitys",
@@ -58326,7 +58326,7 @@
     "author_name": "ThemeGrill",
     "author_url": "https://profiles.wordpress.org/themegrill/",
     "rating": 98,
-    "num_ratings": 1569,
+    "num_ratings": 1568,
     "requires_wordpress": "5.0",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/colormag/",
@@ -58538,20 +58538,20 @@
   {
     "name": "Combat",
     "slug": "combat",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "author_name": "flythemes",
     "author_url": "https://profiles.wordpress.org/fly2sky/",
     "rating": 0,
     "num_ratings": 0,
-    "requires_wordpress": "6.7",
+    "requires_wordpress": "6.8",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/combat/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/combat/screenshot.png?ver=1.0.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/combat/screenshot.png?ver=1.0.2",
     "homepage": "https://wordpress.org/themes/combat/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/combat.1.0.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/combat.1.0.2.zip"
   },
   {
     "name": "Combine Lite",
@@ -59240,7 +59240,7 @@
   {
     "name": "Computer Repair Services",
     "slug": "computer-repair-services",
-    "version": "3.0",
+    "version": "3.2",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 100,
@@ -59248,12 +59248,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/computer-repair-services/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/computer-repair-services/screenshot.png?ver=3.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/computer-repair-services/screenshot.png?ver=3.2",
     "homepage": "https://wordpress.org/themes/computer-repair-services/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/computer-repair-services.3.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/computer-repair-services.3.2.zip"
   },
   {
     "name": "Computer Repair Shop",
@@ -66530,7 +66530,7 @@
   {
     "name": "Crowdfunding Donation",
     "slug": "crowdfunding-donation",
-    "version": "0.8.2",
+    "version": "0.8.4",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -66538,12 +66538,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/crowdfunding-donation/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/crowdfunding-donation/screenshot.png?ver=0.8.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/crowdfunding-donation/screenshot.png?ver=0.8.4",
     "homepage": "https://wordpress.org/themes/crowdfunding-donation/",
     "template": "charity-zone",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/crowdfunding-donation.0.8.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/crowdfunding-donation.0.8.4.zip"
   },
   {
     "name": "Crowdfunding Nonprofit",
@@ -71192,7 +71192,7 @@
   {
     "name": "Delight Bakery",
     "slug": "delight-bakery",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "author_name": "CA WP themes",
     "author_url": "https://profiles.wordpress.org/cawpthemes/",
     "rating": 0,
@@ -71200,12 +71200,12 @@
     "requires_wordpress": "",
     "requires_php": "7.0",
     "preview_url": "https://wp-themes.com/delight-bakery/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/delight-bakery/screenshot.png?ver=1.3.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/delight-bakery/screenshot.png?ver=1.3.1",
     "homepage": "https://wordpress.org/themes/delight-bakery/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/delight-bakery.1.3.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/delight-bakery.1.3.1.zip"
   },
   {
     "name": "Delight Spa",
@@ -73172,7 +73172,7 @@
   {
     "name": "Digi Restaurant",
     "slug": "digi-restaurant",
-    "version": "0.8.8",
+    "version": "0.8.10",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -73180,12 +73180,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/digi-restaurant/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/digi-restaurant/screenshot.png?ver=0.8.8",
+    "screenshot_url": "//ts.w.org/wp-content/themes/digi-restaurant/screenshot.png?ver=0.8.10",
     "homepage": "https://wordpress.org/themes/digi-restaurant/",
     "template": "restaurant-zone",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/digi-restaurant.0.8.8.zip"
+    "download_link": "https://downloads.wordpress.org/theme/digi-restaurant.0.8.10.zip"
   },
   {
     "name": "Digicrew",
@@ -73478,7 +73478,7 @@
   {
     "name": "Digital Books",
     "slug": "digital-books",
-    "version": "0.8.9",
+    "version": "0.8.11",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 20,
@@ -73486,12 +73486,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/digital-books/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/digital-books/screenshot.png?ver=0.8.9",
+    "screenshot_url": "//ts.w.org/wp-content/themes/digital-books/screenshot.png?ver=0.8.11",
     "homepage": "https://wordpress.org/themes/digital-books/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/digital-books.0.8.9.zip"
+    "download_link": "https://downloads.wordpress.org/theme/digital-books.0.8.11.zip"
   },
   {
     "name": "Digital Creator",
@@ -73910,7 +73910,7 @@
   {
     "name": "Digital Storefront",
     "slug": "digital-storefront",
-    "version": "0.8.8",
+    "version": "0.8.10",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -73918,12 +73918,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/digital-storefront/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/digital-storefront/screenshot.png?ver=0.8.8",
+    "screenshot_url": "//ts.w.org/wp-content/themes/digital-storefront/screenshot.png?ver=0.8.10",
     "homepage": "https://wordpress.org/themes/digital-storefront/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/digital-storefront.0.8.8.zip"
+    "download_link": "https://downloads.wordpress.org/theme/digital-storefront.0.8.10.zip"
   },
   {
     "name": "Digital Techup",
@@ -75332,7 +75332,7 @@
   {
     "name": "Dog Breeder",
     "slug": "dog-breeder",
-    "version": "0.7.5",
+    "version": "0.7.7",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 48,
@@ -75340,12 +75340,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/dog-breeder/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/dog-breeder/screenshot.png?ver=0.7.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/dog-breeder/screenshot.png?ver=0.7.7",
     "homepage": "https://wordpress.org/themes/dog-breeder/",
     "template": "pet-care-zone",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/dog-breeder.0.7.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/dog-breeder.0.7.7.zip"
   },
   {
     "name": "Dog Channel",
@@ -79076,7 +79076,7 @@
   {
     "name": "Ecommerce Center",
     "slug": "ecommerce-center",
-    "version": "0.9.0",
+    "version": "0.9.2",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -79084,12 +79084,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/ecommerce-center/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/ecommerce-center/screenshot.png?ver=0.9.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/ecommerce-center/screenshot.png?ver=0.9.2",
     "homepage": "https://wordpress.org/themes/ecommerce-center/",
     "template": "ecommerce-zone",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/ecommerce-center.0.9.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/ecommerce-center.0.9.2.zip"
   },
   {
     "name": "eCommerce Child",
@@ -79616,7 +79616,7 @@
   {
     "name": "Ecommerce Zone",
     "slug": "ecommerce-zone",
-    "version": "1.0.4",
+    "version": "1.0.6",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -79624,12 +79624,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/ecommerce-zone/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/ecommerce-zone/screenshot.png?ver=1.0.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/ecommerce-zone/screenshot.png?ver=1.0.6",
     "homepage": "https://wordpress.org/themes/ecommerce-zone/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/ecommerce-zone.1.0.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/ecommerce-zone.1.0.6.zip"
   },
   {
     "name": "eCommerceFocus",
@@ -81164,7 +81164,7 @@
   {
     "name": "Educational Zone",
     "slug": "educational-zone",
-    "version": "0.8.7",
+    "version": "0.8.9",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 60,
@@ -81172,12 +81172,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/educational-zone/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/educational-zone/screenshot.png?ver=0.8.7",
+    "screenshot_url": "//ts.w.org/wp-content/themes/educational-zone/screenshot.png?ver=0.8.9",
     "homepage": "https://wordpress.org/themes/educational-zone/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/educational-zone.0.8.7.zip"
+    "download_link": "https://downloads.wordpress.org/theme/educational-zone.0.8.9.zip"
   },
   {
     "name": "Educator Academy",
@@ -83558,7 +83558,7 @@
   {
     "name": "EleSpare",
     "slug": "elespare",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "author_name": "EleSpare",
     "author_url": "https://profiles.wordpress.org/elespare/",
     "rating": 0,
@@ -83566,12 +83566,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.0",
     "preview_url": "https://wp-themes.com/elespare/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/elespare/screenshot.png?ver=1.0.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/elespare/screenshot.png?ver=1.0.3",
     "homepage": "https://wordpress.org/themes/elespare/",
     "template": "morenews",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/elespare.1.0.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/elespare.1.0.3.zip"
   },
   {
     "name": "Eleto",
@@ -85070,7 +85070,7 @@
   {
     "name": "Emoza WooCommerce",
     "slug": "emoza-woocommerce",
-    "version": "1.1.5",
+    "version": "1.1.6",
     "author_name": "Emoza",
     "author_url": "https://profiles.wordpress.org/emoza/",
     "rating": 100,
@@ -85078,12 +85078,12 @@
     "requires_wordpress": "6.2",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/emoza-woocommerce/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/emoza-woocommerce/screenshot.png?ver=1.1.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/emoza-woocommerce/screenshot.png?ver=1.1.6",
     "homepage": "https://wordpress.org/themes/emoza-woocommerce/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/emoza-woocommerce.1.1.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/emoza-woocommerce.1.1.6.zip"
   },
   {
     "name": "Emphaino",
@@ -87554,7 +87554,7 @@
   {
     "name": "Espy Jobs",
     "slug": "espy-jobs",
-    "version": "1.0.19",
+    "version": "1.0.20",
     "author_name": "flawlesstheme",
     "author_url": "https://profiles.wordpress.org/flawlesstheme/",
     "rating": 80,
@@ -87562,12 +87562,12 @@
     "requires_wordpress": "",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/espy-jobs/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/espy-jobs/screenshot.png?ver=1.0.19",
+    "screenshot_url": "//ts.w.org/wp-content/themes/espy-jobs/screenshot.png?ver=1.0.20",
     "homepage": "https://wordpress.org/themes/espy-jobs/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/espy-jobs.1.0.19.zip"
+    "download_link": "https://downloads.wordpress.org/theme/espy-jobs.1.0.20.zip"
   },
   {
     "name": "Essence",
@@ -92864,7 +92864,7 @@
   {
     "name": "Fashion Blogs",
     "slug": "fashion-blogs",
-    "version": "0.6.6",
+    "version": "0.6.8",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -92872,12 +92872,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/fashion-blogs/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/fashion-blogs/screenshot.png?ver=0.6.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/fashion-blogs/screenshot.png?ver=0.6.8",
     "homepage": "https://wordpress.org/themes/fashion-blogs/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/fashion-blogs.0.6.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/fashion-blogs.0.6.8.zip"
   },
   {
     "name": "Fashion Boutique",
@@ -92990,7 +92990,7 @@
   {
     "name": "Fashion Ecommerce Zone",
     "slug": "fashion-ecommerce-zone",
-    "version": "3.0",
+    "version": "3.2",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -92998,17 +92998,17 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/fashion-ecommerce-zone/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/fashion-ecommerce-zone/screenshot.png?ver=3.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/fashion-ecommerce-zone/screenshot.png?ver=3.2",
     "homepage": "https://wordpress.org/themes/fashion-ecommerce-zone/",
     "template": "fashion-estore",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/fashion-ecommerce-zone.3.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/fashion-ecommerce-zone.3.2.zip"
   },
   {
     "name": "Fashion Estore",
     "slug": "fashion-estore",
-    "version": "1.0.0",
+    "version": "1.0.2",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 20,
@@ -93016,12 +93016,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/fashion-estore/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/fashion-estore/screenshot.png?ver=1.0.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/fashion-estore/screenshot.png?ver=1.0.2",
     "homepage": "https://wordpress.org/themes/fashion-estore/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/fashion-estore.1.0.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/fashion-estore.1.0.2.zip"
   },
   {
     "name": "Fashion Footwear",
@@ -93224,7 +93224,7 @@
   {
     "name": "Fashion Photography",
     "slug": "fashion-photography",
-    "version": "1.2.4",
+    "version": "1.2.6",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -93232,12 +93232,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/fashion-photography/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/fashion-photography/screenshot.png?ver=1.2.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/fashion-photography/screenshot.png?ver=1.2.6",
     "homepage": "https://wordpress.org/themes/fashion-photography/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/fashion-photography.1.2.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/fashion-photography.1.2.6.zip"
   },
   {
     "name": "Fashion Pin",
@@ -100262,7 +100262,7 @@
   {
     "name": "Food Recipe Blog",
     "slug": "food-recipe-blog",
-    "version": "3.0.5",
+    "version": "3.0.7",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -100270,12 +100270,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/food-recipe-blog/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/food-recipe-blog/screenshot.png?ver=3.0.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/food-recipe-blog/screenshot.png?ver=3.0.7",
     "homepage": "https://wordpress.org/themes/food-recipe-blog/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/food-recipe-blog.3.0.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/food-recipe-blog.3.0.7.zip"
   },
   {
     "name": "Food Recipes",
@@ -100838,7 +100838,7 @@
   {
     "name": "Football Sports Club",
     "slug": "football-sports-club",
-    "version": "0.6.8",
+    "version": "0.6.10",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -100846,12 +100846,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/football-sports-club/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/football-sports-club/screenshot.png?ver=0.6.8",
+    "screenshot_url": "//ts.w.org/wp-content/themes/football-sports-club/screenshot.png?ver=0.6.10",
     "homepage": "https://wordpress.org/themes/football-sports-club/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/football-sports-club.0.6.8.zip"
+    "download_link": "https://downloads.wordpress.org/theme/football-sports-club.0.6.10.zip"
   },
   {
     "name": "For the future",
@@ -106580,7 +106580,7 @@
   {
     "name": "Gardener Lite",
     "slug": "gardener-lite",
-    "version": "0.6.9",
+    "version": "0.6.11",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -106588,12 +106588,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/gardener-lite/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/gardener-lite/screenshot.png?ver=0.6.9",
+    "screenshot_url": "//ts.w.org/wp-content/themes/gardener-lite/screenshot.png?ver=0.6.11",
     "homepage": "https://wordpress.org/themes/gardener-lite/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/gardener-lite.0.6.9.zip"
+    "download_link": "https://downloads.wordpress.org/theme/gardener-lite.0.6.11.zip"
   },
   {
     "name": "Gardenia",
@@ -123266,7 +123266,7 @@
   {
     "name": "Hotel Booking Lite",
     "slug": "hotel-booking-lite",
-    "version": "2.5.2",
+    "version": "2.5.4",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 60,
@@ -123274,12 +123274,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/hotel-booking-lite/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/hotel-booking-lite/screenshot.png?ver=2.5.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/hotel-booking-lite/screenshot.png?ver=2.5.4",
     "homepage": "https://wordpress.org/themes/hotel-booking-lite/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/hotel-booking-lite.2.5.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/hotel-booking-lite.2.5.4.zip"
   },
   {
     "name": "Hotel Booking WDA",
@@ -132554,7 +132554,7 @@
   {
     "name": "Job Stack",
     "slug": "job-stack",
-    "version": "1.0.12",
+    "version": "1.0.13",
     "author_name": "flawlesstheme",
     "author_url": "https://profiles.wordpress.org/flawlesstheme/",
     "rating": 100,
@@ -132562,12 +132562,12 @@
     "requires_wordpress": "",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/job-stack/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/job-stack/screenshot.png?ver=1.0.12",
+    "screenshot_url": "//ts.w.org/wp-content/themes/job-stack/screenshot.png?ver=1.0.13",
     "homepage": "https://wordpress.org/themes/job-stack/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/job-stack.1.0.12.zip"
+    "download_link": "https://downloads.wordpress.org/theme/job-stack.1.0.13.zip"
   },
   {
     "name": "Jobclub",
@@ -136298,7 +136298,7 @@
   {
     "name": "Kids Gift Shop",
     "slug": "kids-gift-shop",
-    "version": "0.6.6",
+    "version": "0.6.8",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -136306,12 +136306,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/kids-gift-shop/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/kids-gift-shop/screenshot.png?ver=0.6.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/kids-gift-shop/screenshot.png?ver=0.6.8",
     "homepage": "https://wordpress.org/themes/kids-gift-shop/",
     "template": "kids-online-store",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/kids-gift-shop.0.6.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/kids-gift-shop.0.6.8.zip"
   },
   {
     "name": "Kids Hive",
@@ -136388,7 +136388,7 @@
   {
     "name": "Kids Online Store",
     "slug": "kids-online-store",
-    "version": "1.0.0",
+    "version": "1.0.2",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -136396,12 +136396,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/kids-online-store/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/kids-online-store/screenshot.png?ver=1.0.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/kids-online-store/screenshot.png?ver=1.0.2",
     "homepage": "https://wordpress.org/themes/kids-online-store/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/kids-online-store.1.0.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/kids-online-store.1.0.2.zip"
   },
   {
     "name": "Kids School",
@@ -142724,7 +142724,7 @@
   {
     "name": "Leitvia",
     "slug": "leitvia",
-    "version": "1.2.76",
+    "version": "1.2.78",
     "author_name": "Patrick Schlesinger",
     "author_url": "https://profiles.wordpress.org/contexlabs/",
     "rating": 0,
@@ -142732,12 +142732,12 @@
     "requires_wordpress": "7.1",
     "requires_php": "8.2",
     "preview_url": "https://wp-themes.com/leitvia/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/leitvia/screenshot.png?ver=1.2.76",
+    "screenshot_url": "//ts.w.org/wp-content/themes/leitvia/screenshot.png?ver=1.2.78",
     "homepage": "https://wordpress.org/themes/leitvia/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/leitvia.1.2.76.zip"
+    "download_link": "https://downloads.wordpress.org/theme/leitvia.1.2.78.zip"
   },
   {
     "name": "Lekh",
@@ -148538,7 +148538,7 @@
   {
     "name": "Magazine Express",
     "slug": "magazine-express",
-    "version": "4.7.6",
+    "version": "4.7.8",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -148546,12 +148546,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/magazine-express/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/magazine-express/screenshot.png?ver=4.7.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/magazine-express/screenshot.png?ver=4.7.8",
     "homepage": "https://wordpress.org/themes/magazine-express/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/magazine-express.4.7.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/magazine-express.4.7.8.zip"
   },
   {
     "name": "Magazine FSE",
@@ -161390,7 +161390,7 @@
   {
     "name": "Mobile Repair Zone",
     "slug": "mobile-repair-zone",
-    "version": "2.5.8",
+    "version": "2.5.10",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -161398,12 +161398,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/mobile-repair-zone/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/mobile-repair-zone/screenshot.png?ver=2.5.8",
+    "screenshot_url": "//ts.w.org/wp-content/themes/mobile-repair-zone/screenshot.png?ver=2.5.10",
     "homepage": "https://wordpress.org/themes/mobile-repair-zone/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/mobile-repair-zone.2.5.8.zip"
+    "download_link": "https://downloads.wordpress.org/theme/mobile-repair-zone.2.5.10.zip"
   },
   {
     "name": "Mobile Shop",
@@ -164342,7 +164342,7 @@
   {
     "name": "Mroya",
     "slug": "mroya",
-    "version": "2.1.4",
+    "version": "2.1.5",
     "author_name": "Uladzimir Kulesh",
     "author_url": "https://profiles.wordpress.org/uladzimirkulesh/",
     "rating": 0,
@@ -164350,17 +164350,17 @@
     "requires_wordpress": "7.1",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/mroya/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/mroya/screenshot.png?ver=2.1.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/mroya/screenshot.png?ver=2.1.5",
     "homepage": "https://wordpress.org/themes/mroya/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/mroya.2.1.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/mroya.2.1.5.zip"
   },
   {
     "name": "Mroya Studio",
     "slug": "mroya-studio",
-    "version": "1.1.3",
+    "version": "1.1.5",
     "author_name": "Uladzimir Kulesh",
     "author_url": "https://profiles.wordpress.org/uladzimirkulesh/",
     "rating": 0,
@@ -164368,12 +164368,12 @@
     "requires_wordpress": "7.1",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/mroya-studio/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/mroya-studio/screenshot.png?ver=1.1.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/mroya-studio/screenshot.png?ver=1.1.5",
     "homepage": "https://wordpress.org/themes/mroya-studio/",
     "template": "mroya",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/mroya-studio.1.1.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/mroya-studio.1.1.5.zip"
   },
   {
     "name": "MRseasons",
@@ -174908,56 +174908,56 @@
   {
     "name": "NewsX Paper",
     "slug": "newsx-paper",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "author_name": "Noor Alam",
     "author_url": "https://profiles.wordpress.org/nalam-1/",
     "rating": 0,
     "num_ratings": 0,
-    "requires_wordpress": "",
+    "requires_wordpress": "6.0",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/newsx-paper/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsx-paper/screenshot.png?ver=1.1.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsx-paper/screenshot.png?ver=1.1.2",
     "homepage": "https://wordpress.org/themes/newsx-paper/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsx-paper.1.1.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsx-paper.1.1.2.zip"
   },
   {
     "name": "Newsx Paper Free",
     "slug": "newsx-paper-free",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "author_name": "Noor Alam",
     "author_url": "https://profiles.wordpress.org/nalam-1/",
     "rating": 0,
     "num_ratings": 0,
-    "requires_wordpress": "",
+    "requires_wordpress": "6.0",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/newsx-paper-free/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsx-paper-free/screenshot.png?ver=1.0.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsx-paper-free/screenshot.png?ver=1.0.4",
     "homepage": "https://wordpress.org/themes/newsx-paper-free/",
     "template": "newsx-paper",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsx-paper-free.1.0.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsx-paper-free.1.0.4.zip"
   },
   {
     "name": "NewsX Paper Lite",
     "slug": "newsx-paper-lite",
-    "version": "1.0.10",
+    "version": "1.0.11",
     "author_name": "Noor Alam",
     "author_url": "https://profiles.wordpress.org/nalam-1/",
     "rating": 0,
     "num_ratings": 0,
-    "requires_wordpress": "",
+    "requires_wordpress": "6.0",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/newsx-paper-lite/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsx-paper-lite/screenshot.png?ver=1.0.10",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsx-paper-lite/screenshot.png?ver=1.0.11",
     "homepage": "https://wordpress.org/themes/newsx-paper-lite/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsx-paper-lite.1.0.10.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsx-paper-lite.1.0.11.zip"
   },
   {
     "name": "Newsxo",
@@ -175736,7 +175736,7 @@
   {
     "name": "NGO Non Profit",
     "slug": "ngo-non-profit",
-    "version": "3.0",
+    "version": "3.2",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -175744,12 +175744,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/ngo-non-profit/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/ngo-non-profit/screenshot.png?ver=3.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/ngo-non-profit/screenshot.png?ver=3.2",
     "homepage": "https://wordpress.org/themes/ngo-non-profit/",
     "template": "charity-zone",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/ngo-non-profit.3.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/ngo-non-profit.3.2.zip"
   },
   {
     "name": "NGO Organization",
@@ -175772,7 +175772,7 @@
   {
     "name": "NGO Social Services",
     "slug": "ngo-social-services",
-    "version": "0.7.1",
+    "version": "0.7.3",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -175780,12 +175780,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/ngo-social-services/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/ngo-social-services/screenshot.png?ver=0.7.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/ngo-social-services/screenshot.png?ver=0.7.3",
     "homepage": "https://wordpress.org/themes/ngo-social-services/",
     "template": "charity-zone",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/ngo-social-services.0.7.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/ngo-social-services.0.7.3.zip"
   },
   {
     "name": "Nhuja News",
@@ -176114,7 +176114,7 @@
   {
     "name": "Nightingale",
     "slug": "nightingale",
-    "version": "3.0.0",
+    "version": "3.0.1",
     "author_name": "NHS College of Leadership and Management Digital Team",
     "author_url": "https://profiles.wordpress.org/nhsleadership/",
     "rating": 100,
@@ -176122,12 +176122,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "8.0",
     "preview_url": "https://wp-themes.com/nightingale/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/nightingale/screenshot.png?ver=3.0.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/nightingale/screenshot.png?ver=3.0.1",
     "homepage": "https://wordpress.org/themes/nightingale/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/nightingale.3.0.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/nightingale.3.0.1.zip"
   },
   {
     "name": "Nightjar",
@@ -181658,20 +181658,20 @@
   {
     "name": "Oneline Lite",
     "slug": "oneline-lite",
-    "version": "6.7.2",
+    "version": "6.8.0",
     "author_name": "ThemeHunk",
     "author_url": "https://profiles.wordpress.org/themehunk/",
     "rating": 66,
     "num_ratings": 3,
     "requires_wordpress": "5.5",
-    "requires_php": "5.5",
+    "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/oneline-lite/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/oneline-lite/screenshot.png?ver=6.7.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/oneline-lite/screenshot.png?ver=6.8.0",
     "homepage": "https://wordpress.org/themes/oneline-lite/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/oneline-lite.6.7.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/oneline-lite.6.8.0.zip"
   },
   {
     "name": "OneLoginBiz",
@@ -182972,7 +182972,7 @@
   {
     "name": "Online Tutor",
     "slug": "online-tutor",
-    "version": "1.2",
+    "version": "1.4",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -182980,12 +182980,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/online-tutor/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/online-tutor/screenshot.png?ver=1.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/online-tutor/screenshot.png?ver=1.4",
     "homepage": "https://wordpress.org/themes/online-tutor/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/online-tutor.1.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/online-tutor.1.4.zip"
   },
   {
     "name": "Online Video Games",
@@ -190460,7 +190460,7 @@
   {
     "name": "Pet Care Zone",
     "slug": "pet-care-zone",
-    "version": "5.0.2",
+    "version": "5.0.4",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 76,
@@ -190468,12 +190468,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/pet-care-zone/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/pet-care-zone/screenshot.png?ver=5.0.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/pet-care-zone/screenshot.png?ver=5.0.4",
     "homepage": "https://wordpress.org/themes/pet-care-zone/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/pet-care-zone.5.0.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/pet-care-zone.5.0.4.zip"
   },
   {
     "name": "Pet Doctor",
@@ -194852,7 +194852,7 @@
   {
     "name": "Plumbing Works",
     "slug": "plumbing-works",
-    "version": "1.0.12",
+    "version": "1.0.13",
     "author_name": "hemaganuwala",
     "author_url": "https://profiles.wordpress.org/hemaganuwala/",
     "rating": 0,
@@ -194860,12 +194860,12 @@
     "requires_wordpress": "",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/plumbing-works/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/plumbing-works/screenshot.png?ver=1.0.12",
+    "screenshot_url": "//ts.w.org/wp-content/themes/plumbing-works/screenshot.png?ver=1.0.13",
     "homepage": "https://wordpress.org/themes/plumbing-works/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/plumbing-works.1.0.12.zip"
+    "download_link": "https://downloads.wordpress.org/theme/plumbing-works.1.0.13.zip"
   },
   {
     "name": "Plus News",
@@ -206120,20 +206120,20 @@
   {
     "name": "RealEstate Press",
     "slug": "realestate-press",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "author_name": "Noor Alam",
     "author_url": "https://profiles.wordpress.org/nalam-1/",
     "rating": 0,
     "num_ratings": 0,
-    "requires_wordpress": "",
-    "requires_php": "5.6",
+    "requires_wordpress": "6.0",
+    "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/realestate-press/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/realestate-press/screenshot.png?ver=1.0.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/realestate-press/screenshot.png?ver=1.0.7",
     "homepage": "https://wordpress.org/themes/realestate-press/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/realestate-press.1.0.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/realestate-press.1.0.7.zip"
   },
   {
     "name": "Realistic",
@@ -209882,7 +209882,7 @@
   {
     "name": "Restaurant Zone",
     "slug": "restaurant-zone",
-    "version": "0.8.7",
+    "version": "0.8.9",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 100,
@@ -209890,12 +209890,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/restaurant-zone/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/restaurant-zone/screenshot.png?ver=0.8.7",
+    "screenshot_url": "//ts.w.org/wp-content/themes/restaurant-zone/screenshot.png?ver=0.8.9",
     "homepage": "https://wordpress.org/themes/restaurant-zone/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/restaurant-zone.0.8.7.zip"
+    "download_link": "https://downloads.wordpress.org/theme/restaurant-zone.0.8.9.zip"
   },
   {
     "name": "Restaurante",
@@ -230708,7 +230708,7 @@
   {
     "name": "Smart Cleaning",
     "slug": "smart-cleaning",
-    "version": "4.8.6",
+    "version": "4.8.8",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 100,
@@ -230716,17 +230716,17 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/smart-cleaning/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/smart-cleaning/screenshot.png?ver=4.8.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/smart-cleaning/screenshot.png?ver=4.8.8",
     "homepage": "https://wordpress.org/themes/smart-cleaning/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/smart-cleaning.4.8.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/smart-cleaning.4.8.8.zip"
   },
   {
     "name": "Smart Cleaning Company",
     "slug": "smart-cleaning-company",
-    "version": "2.5.8",
+    "version": "2.5.10",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -230734,12 +230734,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/smart-cleaning-company/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/smart-cleaning-company/screenshot.png?ver=2.5.8",
+    "screenshot_url": "//ts.w.org/wp-content/themes/smart-cleaning-company/screenshot.png?ver=2.5.10",
     "homepage": "https://wordpress.org/themes/smart-cleaning-company/",
     "template": "smart-cleaning",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/smart-cleaning-company.2.5.8.zip"
+    "download_link": "https://downloads.wordpress.org/theme/smart-cleaning-company.2.5.10.zip"
   },
   {
     "name": "Smart Construction",
@@ -231338,7 +231338,7 @@
   {
     "name": "SmokyFrame",
     "slug": "smokyframe",
-    "version": "0.5.10",
+    "version": "0.5.11",
     "author_name": "SmokySystems",
     "author_url": "https://profiles.wordpress.org/smokysystems/",
     "rating": 0,
@@ -231346,12 +231346,12 @@
     "requires_wordpress": "6.6",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/smokyframe/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/smokyframe/screenshot.png?ver=0.5.10",
+    "screenshot_url": "//ts.w.org/wp-content/themes/smokyframe/screenshot.png?ver=0.5.11",
     "homepage": "https://wordpress.org/themes/smokyframe/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/smokyframe.0.5.10.zip"
+    "download_link": "https://downloads.wordpress.org/theme/smokyframe.0.5.11.zip"
   },
   {
     "name": "Smooth Blog",
@@ -240410,7 +240410,7 @@
   {
     "name": "Studio Sentry",
     "slug": "studio-sentry",
-    "version": "2.0.7",
+    "version": "2.0.8",
     "author_name": "dotcomtek",
     "author_url": "https://profiles.wordpress.org/dotcomtek/",
     "rating": 0,
@@ -240418,12 +240418,12 @@
     "requires_wordpress": "6.2",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/studio-sentry/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/studio-sentry/screenshot.png?ver=2.0.7",
+    "screenshot_url": "//ts.w.org/wp-content/themes/studio-sentry/screenshot.png?ver=2.0.8",
     "homepage": "https://wordpress.org/themes/studio-sentry/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/studio-sentry.2.0.7.zip"
+    "download_link": "https://downloads.wordpress.org/theme/studio-sentry.2.0.8.zip"
   },
   {
     "name": "Studio-X",
@@ -241184,7 +241184,7 @@
   {
     "name": "Suede",
     "slug": "suede",
-    "version": "0.6",
+    "version": "0.7",
     "author_name": "Brian Gardner",
     "author_url": "https://profiles.wordpress.org/bgardner/",
     "rating": 0,
@@ -241192,12 +241192,12 @@
     "requires_wordpress": "7.2",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/suede/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/suede/screenshot.png?ver=0.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/suede/screenshot.png?ver=0.7",
     "homepage": "https://wordpress.org/themes/suede/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/suede.0.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/suede.0.7.zip"
   },
   {
     "name": "SuevaFree",
@@ -242336,7 +242336,7 @@
   {
     "name": "Supermarket Zone",
     "slug": "supermarket-zone",
-    "version": "2.5.8",
+    "version": "2.5.10",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -242344,12 +242344,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/supermarket-zone/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/supermarket-zone/screenshot.png?ver=2.5.8",
+    "screenshot_url": "//ts.w.org/wp-content/themes/supermarket-zone/screenshot.png?ver=2.5.10",
     "homepage": "https://wordpress.org/themes/supermarket-zone/",
     "template": "digital-storefront",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/supermarket-zone.2.5.8.zip"
+    "download_link": "https://downloads.wordpress.org/theme/supermarket-zone.2.5.10.zip"
   },
   {
     "name": "Supermart Ecommerce",
@@ -257276,7 +257276,7 @@
   {
     "name": "Tutor Academy",
     "slug": "tutor-academy",
-    "version": "2.5.8",
+    "version": "2.5.10",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 0,
@@ -257284,12 +257284,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/tutor-academy/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/tutor-academy/screenshot.png?ver=2.5.8",
+    "screenshot_url": "//ts.w.org/wp-content/themes/tutor-academy/screenshot.png?ver=2.5.10",
     "homepage": "https://wordpress.org/themes/tutor-academy/",
     "template": "online-tutor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/tutor-academy.2.5.8.zip"
+    "download_link": "https://downloads.wordpress.org/theme/tutor-academy.2.5.10.zip"
   },
   {
     "name": "Tutor Elearning",
@@ -268436,7 +268436,7 @@
   {
     "name": "Warehouse Cargo",
     "slug": "warehouse-cargo",
-    "version": "2.7.5",
+    "version": "2.7.7",
     "author_name": "themagnifico52",
     "author_url": "https://profiles.wordpress.org/themagnifico52/",
     "rating": 100,
@@ -268444,12 +268444,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/warehouse-cargo/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/warehouse-cargo/screenshot.png?ver=2.7.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/warehouse-cargo/screenshot.png?ver=2.7.7",
     "homepage": "https://wordpress.org/themes/warehouse-cargo/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/warehouse-cargo.2.7.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/warehouse-cargo.2.7.7.zip"
   },
   {
     "name": "Warm Blog",
@@ -281558,7 +281558,7 @@
   {
     "name": "Zita",
     "slug": "zita",
-    "version": "1.7.1",
+    "version": "1.8.0",
     "author_name": "ThemeHunk",
     "author_url": "https://profiles.wordpress.org/themehunk/",
     "rating": 92,
@@ -281566,12 +281566,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "5.5",
     "preview_url": "https://wp-themes.com/zita/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/zita/screenshot.png?ver=1.7.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/zita/screenshot.png?ver=1.8.0",
     "homepage": "https://wordpress.org/themes/zita/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/zita.1.7.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/zita.1.8.0.zip"
   },
   {
     "name": "Zita Storefront",
