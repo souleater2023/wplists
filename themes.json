@@ -3098,7 +3098,7 @@
   {
     "name": "Advance Blog",
     "slug": "advance-blog",
-    "version": "1.3.12",
+    "version": "1.3.13",
     "author_name": "WPInterface",
     "author_url": "https://profiles.wordpress.org/wpinterface/",
     "rating": 0,
@@ -3106,12 +3106,12 @@
     "requires_wordpress": "5.3",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/advance-blog/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/advance-blog/screenshot.png?ver=1.3.12",
+    "screenshot_url": "//ts.w.org/wp-content/themes/advance-blog/screenshot.png?ver=1.3.13",
     "homepage": "https://wordpress.org/themes/advance-blog/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/advance-blog.1.3.12.zip"
+    "download_link": "https://downloads.wordpress.org/theme/advance-blog.1.3.13.zip"
   },
   {
     "name": "Advance Blogging",
@@ -4700,7 +4700,7 @@
   {
     "name": "Agency TWP",
     "slug": "agency-twp",
-    "version": "1.1",
+    "version": "1.2",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -4708,12 +4708,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/agency-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/agency-twp/screenshot.png?ver=1.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/agency-twp/screenshot.png?ver=1.2",
     "homepage": "https://wordpress.org/themes/agency-twp/",
     "template": "agency-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/agency-twp.1.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/agency-twp.1.2.zip"
   },
   {
     "name": "Agency X",
@@ -16256,7 +16256,7 @@
   {
     "name": "Automobile Company",
     "slug": "automobile-company",
-    "version": "1.1",
+    "version": "1.2",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -16264,12 +16264,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/automobile-company/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/automobile-company/screenshot.png?ver=1.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/automobile-company/screenshot.png?ver=1.2",
     "homepage": "https://wordpress.org/themes/automobile-company/",
     "template": "automobile-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/automobile-company.1.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/automobile-company.1.2.zip"
   },
   {
     "name": "Automobile Detailing Shop",
@@ -16400,7 +16400,7 @@
   {
     "name": "Automobile TWP",
     "slug": "automobile-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -16408,12 +16408,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/automobile-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/automobile-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/automobile-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/automobile-twp/",
     "template": "automobile-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/automobile-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/automobile-twp.1.1.zip"
   },
   {
     "name": "Automotive Car Dealer",
@@ -17638,6 +17638,24 @@
     "is_commercial": false,
     "is_community": false,
     "download_link": "https://downloads.wordpress.org/theme/avova.1.0.4.zip"
+  },
+  {
+    "name": "Avozova",
+    "slug": "avozova",
+    "version": "1.41.0",
+    "author_name": "ASH KT GLOBAL",
+    "author_url": "https://profiles.wordpress.org/ashkt/",
+    "rating": 0,
+    "num_ratings": 0,
+    "requires_wordpress": "6.0",
+    "requires_php": "7.4",
+    "preview_url": "https://wp-themes.com/avozova/",
+    "screenshot_url": "//ts.w.org/wp-content/themes/avozova/screenshot.png?ver=1.41.0",
+    "homepage": "https://wordpress.org/themes/avozova/",
+    "template": "",
+    "is_commercial": false,
+    "is_community": false,
+    "download_link": "https://downloads.wordpress.org/theme/avozova.1.41.0.zip"
   },
   {
     "name": "Avril",
@@ -21296,7 +21314,7 @@
   {
     "name": "Beauty Parlour TWP",
     "slug": "beauty-parlour-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -21304,12 +21322,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/beauty-parlour-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/beauty-parlour-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/beauty-parlour-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/beauty-parlour-twp/",
     "template": "beauty-parlour-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/beauty-parlour-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/beauty-parlour-twp.1.1.zip"
   },
   {
     "name": "Beauty Salon Lite",
@@ -30494,7 +30512,7 @@
   {
     "name": "BlogAura",
     "slug": "blogaura",
-    "version": "1.1.9",
+    "version": "1.1.10",
     "author_name": "WPInterface",
     "author_url": "https://profiles.wordpress.org/wpinterface/",
     "rating": 100,
@@ -30502,12 +30520,12 @@
     "requires_wordpress": "5.9",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/blogaura/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/blogaura/screenshot.png?ver=1.1.9",
+    "screenshot_url": "//ts.w.org/wp-content/themes/blogaura/screenshot.png?ver=1.1.10",
     "homepage": "https://wordpress.org/themes/blogaura/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/blogaura.1.1.9.zip"
+    "download_link": "https://downloads.wordpress.org/theme/blogaura.1.1.10.zip"
   },
   {
     "name": "Blogband",
@@ -31016,20 +31034,20 @@
   {
     "name": "Blogfi",
     "slug": "blogfi",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "author_name": "Jahid Hasan",
     "author_url": "https://profiles.wordpress.org/jahidcse/",
     "rating": 100,
     "num_ratings": 1,
     "requires_wordpress": "5.0",
-    "requires_php": "5.6",
+    "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/blogfi/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/blogfi/screenshot.jpg?ver=1.0.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/blogfi/screenshot.jpg?ver=1.0.4",
     "homepage": "https://wordpress.org/themes/blogfi/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/blogfi.1.0.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/blogfi.1.0.4.zip"
   },
   {
     "name": "BlogFlow",
@@ -38628,6 +38646,24 @@
     "download_link": "https://downloads.wordpress.org/theme/bosa-online-shop.1.0.6.zip"
   },
   {
+    "name": "Bosa Organic Farm",
+    "slug": "bosa-organic-farm",
+    "version": "1.0.0",
+    "author_name": "Bosa Themes",
+    "author_url": "https://profiles.wordpress.org/bosathemes/",
+    "rating": 0,
+    "num_ratings": 0,
+    "requires_wordpress": "",
+    "requires_php": "7.4",
+    "preview_url": "https://wp-themes.com/bosa-organic-farm/",
+    "screenshot_url": "//ts.w.org/wp-content/themes/bosa-organic-farm/screenshot.png?ver=1.0.0",
+    "homepage": "https://wordpress.org/themes/bosa-organic-farm/",
+    "template": "",
+    "is_commercial": false,
+    "is_community": false,
+    "download_link": "https://downloads.wordpress.org/theme/bosa-organic-farm.1.0.0.zip"
+  },
+  {
     "name": "Bosa Pharmacy",
     "slug": "bosa-pharmacy",
     "version": "1.0.2",
@@ -42824,7 +42860,7 @@
   {
     "name": "Business Company TWP",
     "slug": "business-company-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -42832,12 +42868,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/business-company-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/business-company-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/business-company-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/business-company-twp/",
     "template": "business-company-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/business-company-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/business-company-twp.1.1.zip"
   },
   {
     "name": "Business Conference",
@@ -46298,7 +46334,7 @@
   {
     "name": "Cafe Coffee Shop",
     "slug": "cafe-coffee-shop",
-    "version": "2.5.8",
+    "version": "2.6.0",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 100,
@@ -46306,12 +46342,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/cafe-coffee-shop/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/cafe-coffee-shop/screenshot.png?ver=2.5.8",
+    "screenshot_url": "//ts.w.org/wp-content/themes/cafe-coffee-shop/screenshot.png?ver=2.6.0",
     "homepage": "https://wordpress.org/themes/cafe-coffee-shop/",
     "template": "vw-bakery",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/cafe-coffee-shop.2.5.8.zip"
+    "download_link": "https://downloads.wordpress.org/theme/cafe-coffee-shop.2.6.0.zip"
   },
   {
     "name": "Cafe Eatery",
@@ -55388,7 +55424,7 @@
   {
     "name": "Cleaning TWP",
     "slug": "cleaning-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -55396,12 +55432,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/cleaning-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/cleaning-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/cleaning-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/cleaning-twp/",
     "template": "cleaning-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/cleaning-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/cleaning-twp.1.1.zip"
   },
   {
     "name": "CleaningAnything",
@@ -60284,7 +60320,7 @@
   {
     "name": "Construction TWP",
     "slug": "construction-twp",
-    "version": "1.1",
+    "version": "1.2",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -60292,12 +60328,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/construction-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/construction-twp/screenshot.png?ver=1.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/construction-twp/screenshot.png?ver=1.2",
     "homepage": "https://wordpress.org/themes/construction-twp/",
     "template": "construction-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/construction-twp.1.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/construction-twp.1.2.zip"
   },
   {
     "name": "Construction Works",
@@ -73298,7 +73334,7 @@
   {
     "name": "DigiFlash",
     "slug": "digiflash",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "author_name": "DigiHold",
     "author_url": "https://profiles.wordpress.org/digihold/",
     "rating": 100,
@@ -73306,12 +73342,12 @@
     "requires_wordpress": "",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/digiflash/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/digiflash/screenshot.png?ver=1.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/digiflash/screenshot.png?ver=1.3.0",
     "homepage": "https://wordpress.org/themes/digiflash/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/digiflash.1.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/digiflash.1.3.0.zip"
   },
   {
     "name": "DigiFly",
@@ -73334,7 +73370,7 @@
   {
     "name": "DigiFusion",
     "slug": "digifusion",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "author_name": "DigiHold",
     "author_url": "https://profiles.wordpress.org/digihold/",
     "rating": 100,
@@ -73342,12 +73378,12 @@
     "requires_wordpress": "",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/digifusion/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/digifusion/screenshot.png?ver=1.2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/digifusion/screenshot.png?ver=1.3.0",
     "homepage": "https://wordpress.org/themes/digifusion/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/digifusion.1.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/digifusion.1.3.0.zip"
   },
   {
     "name": "Digihigh Lite",
@@ -75224,7 +75260,7 @@
   {
     "name": "Doctor Service",
     "slug": "doctor-service",
-    "version": "1.5",
+    "version": "1.6",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -75232,12 +75268,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/doctor-service/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/doctor-service/screenshot.png?ver=1.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/doctor-service/screenshot.png?ver=1.6",
     "homepage": "https://wordpress.org/themes/doctor-service/",
     "template": "health-service",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/doctor-service.1.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/doctor-service.1.6.zip"
   },
   {
     "name": "DoctorHub",
@@ -75926,7 +75962,7 @@
   {
     "name": "Dostart",
     "slug": "dostart",
-    "version": "1.2.1",
+    "version": "1.2.3",
     "author_name": "CodePopular",
     "author_url": "https://profiles.wordpress.org/codepopular/",
     "rating": 100,
@@ -75934,12 +75970,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/dostart/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/dostart/screenshot.png?ver=1.2.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/dostart/screenshot.png?ver=1.2.3",
     "homepage": "https://wordpress.org/themes/dostart/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/dostart.1.2.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/dostart.1.2.3.zip"
   },
   {
     "name": "Dot Blog",
@@ -79976,7 +80012,7 @@
   {
     "name": "Editor News",
     "slug": "editor-news",
-    "version": "3.7",
+    "version": "3.8",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -79984,12 +80020,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/editor-news/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/editor-news/screenshot.png?ver=3.7",
+    "screenshot_url": "//ts.w.org/wp-content/themes/editor-news/screenshot.png?ver=3.8",
     "homepage": "https://wordpress.org/themes/editor-news/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/editor-news.3.7.zip"
+    "download_link": "https://downloads.wordpress.org/theme/editor-news.3.8.zip"
   },
   {
     "name": "Editorial",
@@ -80120,7 +80156,7 @@
   {
     "name": "EditorPress",
     "slug": "editorpress",
-    "version": "2.0",
+    "version": "2.1",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -80128,12 +80164,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/editorpress/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/editorpress/screenshot.png?ver=2.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/editorpress/screenshot.png?ver=2.1",
     "homepage": "https://wordpress.org/themes/editorpress/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/editorpress.2.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/editorpress.2.1.zip"
   },
   {
     "name": "edsBootstrap",
@@ -81020,7 +81056,7 @@
   {
     "name": "Education TWP",
     "slug": "education-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -81028,12 +81064,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/education-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/education-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/education-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/education-twp/",
     "template": "education-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/education-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/education-twp.1.1.zip"
   },
   {
     "name": "Education Way",
@@ -88562,7 +88598,7 @@
   {
     "name": "Event TWP",
     "slug": "event-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -88570,12 +88606,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/event-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/event-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/event-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/event-twp/",
     "template": "event-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/event-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/event-twp.1.1.zip"
   },
   {
     "name": "EventBell",
@@ -95654,7 +95690,7 @@
   {
     "name": "Finance Company",
     "slug": "finance-company",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -95662,12 +95698,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/finance-company/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/finance-company/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/finance-company/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/finance-company/",
     "template": "finance-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/finance-company.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/finance-company.1.1.zip"
   },
   {
     "name": "Finance Consultr",
@@ -95726,7 +95762,7 @@
   {
     "name": "Finance TWP",
     "slug": "finance-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -95734,12 +95770,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/finance-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/finance-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/finance-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/finance-twp/",
     "template": "finance-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/finance-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/finance-twp.1.1.zip"
   },
   {
     "name": "FinanceConsulting",
@@ -99740,7 +99776,7 @@
   {
     "name": "FoA Cleaner",
     "slug": "foa-cleaner",
-    "version": "1.0.0",
+    "version": "1.1.2",
     "author_name": "ivans3m",
     "author_url": "https://profiles.wordpress.org/ivans3m/",
     "rating": 0,
@@ -99748,12 +99784,12 @@
     "requires_wordpress": "6.6",
     "requires_php": "8.0",
     "preview_url": "https://wp-themes.com/foa-cleaner/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/foa-cleaner/screenshot.png?ver=1.0.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/foa-cleaner/screenshot.png?ver=1.1.2",
     "homepage": "https://wordpress.org/themes/foa-cleaner/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/foa-cleaner.1.0.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/foa-cleaner.1.1.2.zip"
   },
   {
     "name": "Foam",
@@ -102440,7 +102476,7 @@
   {
     "name": "Frankfurt News",
     "slug": "frankfurt-news",
-    "version": "3.2",
+    "version": "3.3",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -102448,12 +102484,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/frankfurt-news/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/frankfurt-news/screenshot.png?ver=3.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/frankfurt-news/screenshot.png?ver=3.3",
     "homepage": "https://wordpress.org/themes/frankfurt-news/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/frankfurt-news.3.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/frankfurt-news.3.3.zip"
   },
   {
     "name": "Franklin",
@@ -116930,7 +116966,7 @@
   {
     "name": "Gym Bond",
     "slug": "gym-bond",
-    "version": "1.3",
+    "version": "1.4",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -116938,12 +116974,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/gym-bond/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/gym-bond/screenshot.png?ver=1.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/gym-bond/screenshot.png?ver=1.4",
     "homepage": "https://wordpress.org/themes/gym-bond/",
     "template": "gymnaz",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/gym-bond.1.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/gym-bond.1.4.zip"
   },
   {
     "name": "Gym Coach",
@@ -116966,7 +117002,7 @@
   {
     "name": "Gym Edge",
     "slug": "gym-edge",
-    "version": "1.1",
+    "version": "1.2",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -116974,12 +117010,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/gym-edge/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/gym-edge/screenshot.png?ver=1.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/gym-edge/screenshot.png?ver=1.2",
     "homepage": "https://wordpress.org/themes/gym-edge/",
     "template": "gymnaz",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/gym-edge.1.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/gym-edge.1.2.zip"
   },
   {
     "name": "Gym Elementor",
@@ -117038,7 +117074,7 @@
   {
     "name": "Gym Fitness WP",
     "slug": "gym-fitness-wp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -117046,12 +117082,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/gym-fitness-wp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/gym-fitness-wp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/gym-fitness-wp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/gym-fitness-wp/",
     "template": "gymnaz",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/gym-fitness-wp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/gym-fitness-wp.1.1.zip"
   },
   {
     "name": "Gym Master",
@@ -117128,7 +117164,7 @@
   {
     "name": "GYM TWP",
     "slug": "gym-twp",
-    "version": "1.2",
+    "version": "1.3",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -117136,12 +117172,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/gym-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/gym-twp/screenshot.png?ver=1.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/gym-twp/screenshot.png?ver=1.3",
     "homepage": "https://wordpress.org/themes/gym-twp/",
     "template": "gym-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/gym-twp.1.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/gym-twp.1.3.zip"
   },
   {
     "name": "Gym Workout",
@@ -117164,7 +117200,7 @@
   {
     "name": "GYM WT",
     "slug": "gym-wt",
-    "version": "1.3",
+    "version": "1.4",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -117172,12 +117208,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/gym-wt/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/gym-wt/screenshot.png?ver=1.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/gym-wt/screenshot.png?ver=1.4",
     "homepage": "https://wordpress.org/themes/gym-wt/",
     "template": "gymnaz",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/gym-wt.1.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/gym-wt.1.4.zip"
   },
   {
     "name": "Gymfinity FSE",
@@ -117254,7 +117290,7 @@
   {
     "name": "Gymnaz Fitness",
     "slug": "gymnaz-fitness",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -117262,17 +117298,17 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/gymnaz-fitness/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/gymnaz-fitness/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/gymnaz-fitness/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/gymnaz-fitness/",
     "template": "gymnaz",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/gymnaz-fitness.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/gymnaz-fitness.1.1.zip"
   },
   {
     "name": "Gymnaz Health",
     "slug": "gymnaz-health",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -117280,12 +117316,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/gymnaz-health/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/gymnaz-health/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/gymnaz-health/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/gymnaz-health/",
     "template": "gymnaz",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/gymnaz-health.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/gymnaz-health.1.1.zip"
   },
   {
     "name": "GymPress",
@@ -123194,7 +123230,7 @@
   {
     "name": "Hosptial Service",
     "slug": "hosptial-service",
-    "version": "1.2",
+    "version": "1.3",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -123202,12 +123238,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/hosptial-service/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/hosptial-service/screenshot.png?ver=1.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/hosptial-service/screenshot.png?ver=1.3",
     "homepage": "https://wordpress.org/themes/hosptial-service/",
     "template": "health-service",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/hosptial-service.1.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/hosptial-service.1.3.zip"
   },
   {
     "name": "Hosteria",
@@ -130088,7 +130124,7 @@
   {
     "name": "Irvine News",
     "slug": "irvine-news",
-    "version": "4.1",
+    "version": "4.2",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -130096,12 +130132,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/irvine-news/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/irvine-news/screenshot.png?ver=4.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/irvine-news/screenshot.png?ver=4.2",
     "homepage": "https://wordpress.org/themes/irvine-news/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/irvine-news.4.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/irvine-news.4.2.zip"
   },
   {
     "name": "IS-Medify",
@@ -137108,7 +137144,7 @@
   {
     "name": "Kinetic Fitness",
     "slug": "kinetic-fitness",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "author_name": "devstore",
     "author_url": "https://profiles.wordpress.org/antinet/",
     "rating": 0,
@@ -137116,12 +137152,12 @@
     "requires_wordpress": "6.7",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/kinetic-fitness/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/kinetic-fitness/screenshot.png?ver=1.0.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/kinetic-fitness/screenshot.png?ver=1.0.4",
     "homepage": "https://wordpress.org/themes/kinetic-fitness/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/kinetic-fitness.1.0.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/kinetic-fitness.1.0.4.zip"
   },
   {
     "name": "KineticHub Canvas",
@@ -141086,7 +141122,7 @@
   {
     "name": "Law Firm Lite",
     "slug": "law-firm-lite",
-    "version": "1.4.9",
+    "version": "1.5.1",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 100,
@@ -141094,12 +141130,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/law-firm-lite/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/law-firm-lite/screenshot.png?ver=1.4.9",
+    "screenshot_url": "//ts.w.org/wp-content/themes/law-firm-lite/screenshot.png?ver=1.5.1",
     "homepage": "https://wordpress.org/themes/law-firm-lite/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/law-firm-lite.1.4.9.zip"
+    "download_link": "https://downloads.wordpress.org/theme/law-firm-lite.1.5.1.zip"
   },
   {
     "name": "Law Justice",
@@ -141536,7 +141572,7 @@
   {
     "name": "Lawyer TWP",
     "slug": "lawyer-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -141544,12 +141580,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/lawyer-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/lawyer-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/lawyer-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/lawyer-twp/",
     "template": "lawyer-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/lawyer-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/lawyer-twp.1.1.zip"
   },
   {
     "name": "Lawyer WP",
@@ -154442,7 +154478,7 @@
   {
     "name": "Medford News",
     "slug": "medford-news",
-    "version": "3.7",
+    "version": "3.8",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -154450,12 +154486,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/medford-news/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/medford-news/screenshot.png?ver=3.7",
+    "screenshot_url": "//ts.w.org/wp-content/themes/medford-news/screenshot.png?ver=3.8",
     "homepage": "https://wordpress.org/themes/medford-news/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/medford-news.3.7.zip"
+    "download_link": "https://downloads.wordpress.org/theme/medford-news.3.8.zip"
   },
   {
     "name": "Medha",
@@ -155072,7 +155108,7 @@
   {
     "name": "Medical Service",
     "slug": "medical-service",
-    "version": "1.5",
+    "version": "1.6",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -155080,12 +155116,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/medical-service/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/medical-service/screenshot.png?ver=1.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/medical-service/screenshot.png?ver=1.6",
     "homepage": "https://wordpress.org/themes/medical-service/",
     "template": "health-service",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/medical-service.1.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/medical-service.1.6.zip"
   },
   {
     "name": "Medical Spa",
@@ -162128,7 +162164,7 @@
   {
     "name": "Modern Restaurant",
     "slug": "modern-restaurant",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -162136,12 +162172,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/modern-restaurant/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/modern-restaurant/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/modern-restaurant/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/modern-restaurant/",
     "template": "restaurant-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/modern-restaurant.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/modern-restaurant.1.1.zip"
   },
   {
     "name": "Modern Salon",
@@ -164108,7 +164144,7 @@
   {
     "name": "Movie Critic Review",
     "slug": "movie-critic-review",
-    "version": "0.9.4",
+    "version": "0.9.6",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 0,
@@ -164116,12 +164152,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/movie-critic-review/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/movie-critic-review/screenshot.png?ver=0.9.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/movie-critic-review/screenshot.png?ver=0.9.6",
     "homepage": "https://wordpress.org/themes/movie-critic-review/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/movie-critic-review.0.9.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/movie-critic-review.0.9.6.zip"
   },
   {
     "name": "Movie Rating Blog",
@@ -170480,7 +170516,7 @@
   {
     "name": "News Digest",
     "slug": "news-digest",
-    "version": "7.0",
+    "version": "7.1",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -170488,12 +170524,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/news-digest/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/news-digest/screenshot.png?ver=7.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/news-digest/screenshot.png?ver=7.1",
     "homepage": "https://wordpress.org/themes/news-digest/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/news-digest.7.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/news-digest.7.1.zip"
   },
   {
     "name": "News Element",
@@ -170606,7 +170642,7 @@
   {
     "name": "News Gadgets",
     "slug": "news-gadgets",
-    "version": "4.5",
+    "version": "4.6",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -170614,17 +170650,17 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/news-gadgets/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/news-gadgets/screenshot.png?ver=4.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/news-gadgets/screenshot.png?ver=4.6",
     "homepage": "https://wordpress.org/themes/news-gadgets/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/news-gadgets.4.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/news-gadgets.4.6.zip"
   },
   {
     "name": "News Gallery",
     "slug": "news-gallery",
-    "version": "2.3",
+    "version": "2.4",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -170632,12 +170668,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/news-gallery/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/news-gallery/screenshot.png?ver=2.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/news-gallery/screenshot.png?ver=2.4",
     "homepage": "https://wordpress.org/themes/news-gallery/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/news-gallery.2.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/news-gallery.2.4.zip"
   },
   {
     "name": "News Get",
@@ -170948,7 +170984,7 @@
   {
     "name": "News Mart",
     "slug": "news-mart",
-    "version": "2.8",
+    "version": "2.9",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -170956,12 +170992,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/news-mart/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/news-mart/screenshot.png?ver=2.8",
+    "screenshot_url": "//ts.w.org/wp-content/themes/news-mart/screenshot.png?ver=2.9",
     "homepage": "https://wordpress.org/themes/news-mart/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/news-mart.2.8.zip"
+    "download_link": "https://downloads.wordpress.org/theme/news-mart.2.9.zip"
   },
   {
     "name": "News Maxx - Lite",
@@ -171362,7 +171398,7 @@
   {
     "name": "News Spark",
     "slug": "news-spark",
-    "version": "1.8",
+    "version": "1.9",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -171370,12 +171406,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/news-spark/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/news-spark/screenshot.png?ver=1.8",
+    "screenshot_url": "//ts.w.org/wp-content/themes/news-spark/screenshot.png?ver=1.9",
     "homepage": "https://wordpress.org/themes/news-spark/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/news-spark.1.8.zip"
+    "download_link": "https://downloads.wordpress.org/theme/news-spark.1.9.zip"
   },
   {
     "name": "News Steam",
@@ -171452,7 +171488,7 @@
   {
     "name": "News Techno",
     "slug": "news-techno",
-    "version": "1.5",
+    "version": "1.6",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -171460,12 +171496,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/news-techno/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/news-techno/screenshot.png?ver=1.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/news-techno/screenshot.png?ver=1.6",
     "homepage": "https://wordpress.org/themes/news-techno/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/news-techno.1.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/news-techno.1.6.zip"
   },
   {
     "name": "News Time",
@@ -171920,7 +171956,7 @@
   {
     "name": "NewsBerry",
     "slug": "newsberry",
-    "version": "1.2.10",
+    "version": "1.2.11",
     "author_name": "WPInterface",
     "author_url": "https://profiles.wordpress.org/wpinterface/",
     "rating": 0,
@@ -171928,12 +171964,12 @@
     "requires_wordpress": "5.9",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/newsberry/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsberry/screenshot.png?ver=1.2.10",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsberry/screenshot.png?ver=1.2.11",
     "homepage": "https://wordpress.org/themes/newsberry/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsberry.1.2.10.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsberry.1.2.11.zip"
   },
   {
     "name": "Newsbes",
@@ -172370,7 +172406,7 @@
   {
     "name": "NewsCorn",
     "slug": "newscorn",
-    "version": "5.9",
+    "version": "6.0",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -172378,12 +172414,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/newscorn/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newscorn/screenshot.png?ver=5.9",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newscorn/screenshot.png?ver=6.0",
     "homepage": "https://wordpress.org/themes/newscorn/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newscorn.5.9.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newscorn.6.0.zip"
   },
   {
     "name": "NewsCorp",
@@ -172658,7 +172694,7 @@
   {
     "name": "NewsExo",
     "slug": "newsexo",
-    "version": "9.9",
+    "version": "10.0",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 100,
@@ -172666,17 +172702,17 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/newsexo/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsexo/screenshot.png?ver=9.9",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsexo/screenshot.png?ver=10.0",
     "homepage": "https://wordpress.org/themes/newsexo/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsexo.9.9.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsexo.10.0.zip"
   },
   {
     "name": "NewsExo Dark",
     "slug": "newsexo-dark",
-    "version": "1.1",
+    "version": "1.2",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -172684,12 +172720,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/newsexo-dark/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsexo-dark/screenshot.png?ver=1.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsexo-dark/screenshot.png?ver=1.2",
     "homepage": "https://wordpress.org/themes/newsexo-dark/",
     "template": "newsexo",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsexo-dark.1.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsexo-dark.1.2.zip"
   },
   {
     "name": "Newsexpress",
@@ -172982,7 +173018,7 @@
   {
     "name": "Newsio",
     "slug": "newsio",
-    "version": "7.3",
+    "version": "7.4",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -172990,12 +173026,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/newsio/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/newsio/screenshot.png?ver=7.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/newsio/screenshot.png?ver=7.4",
     "homepage": "https://wordpress.org/themes/newsio/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/newsio.7.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/newsio.7.4.zip"
   },
   {
     "name": "Newsis",
@@ -177320,7 +177356,7 @@
   {
     "name": "Non Profit TWP",
     "slug": "non-profit-twp",
-    "version": "1.1",
+    "version": "1.2",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -177328,12 +177364,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/non-profit-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/non-profit-twp/screenshot.png?ver=1.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/non-profit-twp/screenshot.png?ver=1.2",
     "homepage": "https://wordpress.org/themes/non-profit-twp/",
     "template": "non-profit-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/non-profit-twp.1.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/non-profit-twp.1.2.zip"
   },
   {
     "name": "NoNa",
@@ -178670,7 +178706,7 @@
   {
     "name": "Nursing Home",
     "slug": "nursing-home",
-    "version": "1.4",
+    "version": "1.5",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -178678,17 +178714,17 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/nursing-home/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/nursing-home/screenshot.png?ver=1.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/nursing-home/screenshot.png?ver=1.5",
     "homepage": "https://wordpress.org/themes/nursing-home/",
     "template": "health-service",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/nursing-home.1.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/nursing-home.1.5.zip"
   },
   {
     "name": "Nursing Service",
     "slug": "nursing-service",
-    "version": "1.4",
+    "version": "1.5",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -178696,12 +178732,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/nursing-service/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/nursing-service/screenshot.png?ver=1.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/nursing-service/screenshot.png?ver=1.5",
     "homepage": "https://wordpress.org/themes/nursing-service/",
     "template": "health-service",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/nursing-service.1.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/nursing-service.1.5.zip"
   },
   {
     "name": "Nut",
@@ -187418,7 +187454,7 @@
   {
     "name": "Parabola",
     "slug": "parabola",
-    "version": "2.4.3",
+    "version": "2.4.4",
     "author_name": "CryoutCreations",
     "author_url": "https://profiles.wordpress.org/cryout-creations/",
     "rating": 98,
@@ -187426,12 +187462,12 @@
     "requires_wordpress": "",
     "requires_php": "5.4",
     "preview_url": "https://wp-themes.com/parabola/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/parabola/screenshot.png?ver=2.4.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/parabola/screenshot.png?ver=2.4.4",
     "homepage": "https://wordpress.org/themes/parabola/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/parabola.2.4.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/parabola.2.4.4.zip"
   },
   {
     "name": "Paradise",
@@ -188080,6 +188116,24 @@
     "is_commercial": true,
     "is_community": false,
     "download_link": "https://downloads.wordpress.org/theme/parvati.1.5.0.zip"
+  },
+  {
+    "name": "Pas Mal",
+    "slug": "pas-mal",
+    "version": "1.3.0",
+    "author_name": "theodorebia",
+    "author_url": "https://profiles.wordpress.org/theodorebia/",
+    "rating": 0,
+    "num_ratings": 0,
+    "requires_wordpress": "6.6",
+    "requires_php": "8.1",
+    "preview_url": "https://wp-themes.com/pas-mal/",
+    "screenshot_url": "//ts.w.org/wp-content/themes/pas-mal/screenshot.png?ver=1.3.0",
+    "homepage": "https://wordpress.org/themes/pas-mal/",
+    "template": "",
+    "is_commercial": false,
+    "is_community": false,
+    "download_link": "https://downloads.wordpress.org/theme/pas-mal.1.3.0.zip"
   },
   {
     "name": "Pasal Ecommerce",
@@ -192008,7 +192062,7 @@
   {
     "name": "Photography Professional TWP",
     "slug": "photography-professional-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -192016,12 +192070,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/photography-professional-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/photography-professional-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/photography-professional-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/photography-professional-twp/",
     "template": "photography-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/photography-professional-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/photography-professional-twp.1.1.zip"
   },
   {
     "name": "Photography Studio",
@@ -199334,7 +199388,7 @@
   {
     "name": "Prime Fitness Gym",
     "slug": "prime-fitness-gym",
-    "version": "1.0.41",
+    "version": "1.0.42",
     "author_name": "hemaganuwala",
     "author_url": "https://profiles.wordpress.org/hemaganuwala/",
     "rating": 0,
@@ -199342,12 +199396,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/prime-fitness-gym/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/prime-fitness-gym/screenshot.png?ver=1.0.41",
+    "screenshot_url": "//ts.w.org/wp-content/themes/prime-fitness-gym/screenshot.png?ver=1.0.42",
     "homepage": "https://wordpress.org/themes/prime-fitness-gym/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/prime-fitness-gym.1.0.41.zip"
+    "download_link": "https://downloads.wordpress.org/theme/prime-fitness-gym.1.0.42.zip"
   },
   {
     "name": "Prime FSE",
@@ -199424,7 +199478,7 @@
   {
     "name": "Prime Industry",
     "slug": "prime-industry",
-    "version": "1.0.33",
+    "version": "1.0.34",
     "author_name": "hemaganuwala",
     "author_url": "https://profiles.wordpress.org/hemaganuwala/",
     "rating": 0,
@@ -199432,12 +199486,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/prime-industry/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/prime-industry/screenshot.png?ver=1.0.33",
+    "screenshot_url": "//ts.w.org/wp-content/themes/prime-industry/screenshot.png?ver=1.0.34",
     "homepage": "https://wordpress.org/themes/prime-industry/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/prime-industry.1.0.33.zip"
+    "download_link": "https://downloads.wordpress.org/theme/prime-industry.1.0.34.zip"
   },
   {
     "name": "Prime Interior Designer",
@@ -201260,7 +201314,7 @@
   {
     "name": "Property Management Directory",
     "slug": "property-management-directory",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -201268,12 +201322,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/property-management-directory/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/property-management-directory/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/property-management-directory/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/property-management-directory/",
     "template": "real-estate-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/property-management-directory.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/property-management-directory.1.1.zip"
   },
   {
     "name": "Proprietor",
@@ -201422,7 +201476,7 @@
   {
     "name": "Provo News",
     "slug": "provo-news",
-    "version": "5.4",
+    "version": "5.5",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -201430,12 +201484,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/provo-news/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/provo-news/screenshot.png?ver=5.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/provo-news/screenshot.png?ver=5.5",
     "homepage": "https://wordpress.org/themes/provo-news/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/provo-news.5.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/provo-news.5.5.zip"
   },
   {
     "name": "ProWP",
@@ -205922,7 +205976,7 @@
   {
     "name": "Real Estate Property Elementor",
     "slug": "real-estate-property-elementor",
-    "version": "1.3",
+    "version": "1.4",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -205930,12 +205984,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/real-estate-property-elementor/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/real-estate-property-elementor/screenshot.png?ver=1.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/real-estate-property-elementor/screenshot.png?ver=1.4",
     "homepage": "https://wordpress.org/themes/real-estate-property-elementor/",
     "template": "real-estate-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/real-estate-property-elementor.1.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/real-estate-property-elementor.1.4.zip"
   },
   {
     "name": "Real Estate Realista",
@@ -208046,7 +208100,7 @@
   {
     "name": "Religion TWP",
     "slug": "religion-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -208054,12 +208108,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/religion-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/religion-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/religion-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/religion-twp/",
     "template": "religion-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/religion-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/religion-twp.1.1.zip"
   },
   {
     "name": "Relyo",
@@ -216992,7 +217046,7 @@
   {
     "name": "Seattle News",
     "slug": "seattle-news",
-    "version": "5.1",
+    "version": "5.2",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -217000,12 +217054,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/seattle-news/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/seattle-news/screenshot.png?ver=5.1",
+    "screenshot_url": "//ts.w.org/wp-content/themes/seattle-news/screenshot.png?ver=5.2",
     "homepage": "https://wordpress.org/themes/seattle-news/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/seattle-news.5.1.zip"
+    "download_link": "https://downloads.wordpress.org/theme/seattle-news.5.2.zip"
   },
   {
     "name": "seawater",
@@ -217708,6 +217762,24 @@
     "is_commercial": false,
     "is_community": false,
     "download_link": "https://downloads.wordpress.org/theme/sen-education.1.0.1.zip"
+  },
+  {
+    "name": "Sen RealEstate FSE",
+    "slug": "sen-realestate-fse",
+    "version": "1.0.1",
+    "author_name": "sensationaltheme",
+    "author_url": "https://profiles.wordpress.org/sensationaltheme/",
+    "rating": 0,
+    "num_ratings": 0,
+    "requires_wordpress": "6.0",
+    "requires_php": "5.6",
+    "preview_url": "https://wp-themes.com/sen-realestate-fse/",
+    "screenshot_url": "//ts.w.org/wp-content/themes/sen-realestate-fse/screenshot.png?ver=1.0.1",
+    "homepage": "https://wordpress.org/themes/sen-realestate-fse/",
+    "template": "",
+    "is_commercial": false,
+    "is_community": false,
+    "download_link": "https://downloads.wordpress.org/theme/sen-realestate-fse.1.0.1.zip"
   },
   {
     "name": "Sen Travel",
@@ -232778,7 +232850,7 @@
   {
     "name": "Software Company TWP",
     "slug": "software-company-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -232786,12 +232858,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/software-company-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/software-company-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/software-company-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/software-company-twp/",
     "template": "software-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/software-company-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/software-company-twp.1.1.zip"
   },
   {
     "name": "Software Elementor",
@@ -233894,7 +233966,7 @@
   {
     "name": "Spa Salon Elementor",
     "slug": "spa-salon-elementor",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -233902,12 +233974,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/spa-salon-elementor/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/spa-salon-elementor/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/spa-salon-elementor/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/spa-salon-elementor/",
     "template": "beauty-parlour-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/spa-salon-elementor.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/spa-salon-elementor.1.1.zip"
   },
   {
     "name": "Spa Sauna",
@@ -233984,7 +234056,7 @@
   {
     "name": "SPA TWP",
     "slug": "spa-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -233992,12 +234064,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/spa-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/spa-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/spa-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/spa-twp/",
     "template": "beauty-parlour-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/spa-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/spa-twp.1.1.zip"
   },
   {
     "name": "Spabeauty",
@@ -237872,7 +237944,7 @@
   {
     "name": "Startup Business Elementor",
     "slug": "startup-business-elementor",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -237880,12 +237952,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/startup-business-elementor/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/startup-business-elementor/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/startup-business-elementor/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/startup-business-elementor/",
     "template": "business-company-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/startup-business-elementor.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/startup-business-elementor.1.1.zip"
   },
   {
     "name": "Startup Consultant",
@@ -241778,7 +241850,7 @@
   {
     "name": "Summer Camp",
     "slug": "summer-camp",
-    "version": "0.6.7",
+    "version": "0.6.9",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 100,
@@ -241786,12 +241858,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/summer-camp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/summer-camp/screenshot.png?ver=0.6.7",
+    "screenshot_url": "//ts.w.org/wp-content/themes/summer-camp/screenshot.png?ver=0.6.9",
     "homepage": "https://wordpress.org/themes/summer-camp/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/summer-camp.0.6.7.zip"
+    "download_link": "https://downloads.wordpress.org/theme/summer-camp.0.6.9.zip"
   },
   {
     "name": "Summer Fashion Store",
@@ -254054,7 +254126,7 @@
   {
     "name": "Travel Edition",
     "slug": "travel-edition",
-    "version": "1.3",
+    "version": "1.4",
     "author_name": "Theme Arile",
     "author_url": "https://profiles.wordpress.org/themearile/",
     "rating": 0,
@@ -254062,12 +254134,12 @@
     "requires_wordpress": "",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/travel-edition/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/travel-edition/screenshot.png?ver=1.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/travel-edition/screenshot.png?ver=1.4",
     "homepage": "https://wordpress.org/themes/travel-edition/",
     "template": "newsexo",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/travel-edition.1.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/travel-edition.1.4.zip"
   },
   {
     "name": "Travel Elemento",
@@ -256988,7 +257060,7 @@
   {
     "name": "TruthNews",
     "slug": "truthnews",
-    "version": "1.2.6",
+    "version": "1.2.7",
     "author_name": "WPInterface",
     "author_url": "https://profiles.wordpress.org/wpinterface/",
     "rating": 0,
@@ -256996,12 +257068,12 @@
     "requires_wordpress": "5.9",
     "requires_php": "7.4",
     "preview_url": "https://wp-themes.com/truthnews/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/truthnews/screenshot.png?ver=1.2.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/truthnews/screenshot.png?ver=1.2.7",
     "homepage": "https://wordpress.org/themes/truthnews/",
     "template": "",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/truthnews.1.2.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/truthnews.1.2.7.zip"
   },
   {
     "name": "TryVary",
@@ -263720,7 +263792,7 @@
   {
     "name": "Video Podcasting",
     "slug": "video-podcasting",
-    "version": "1.2.6",
+    "version": "1.2.8",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 60,
@@ -263728,12 +263800,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/video-podcasting/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/video-podcasting/screenshot.png?ver=1.2.6",
+    "screenshot_url": "//ts.w.org/wp-content/themes/video-podcasting/screenshot.png?ver=1.2.8",
     "homepage": "https://wordpress.org/themes/video-podcasting/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/video-podcasting.1.2.6.zip"
+    "download_link": "https://downloads.wordpress.org/theme/video-podcasting.1.2.8.zip"
   },
   {
     "name": "Video Streaming",
@@ -266366,7 +266438,7 @@
   {
     "name": "VW Automobile Lite",
     "slug": "vw-automobile-lite",
-    "version": "2.4.2",
+    "version": "2.4.4",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 100,
@@ -266374,12 +266446,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/vw-automobile-lite/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/vw-automobile-lite/screenshot.png?ver=2.4.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/vw-automobile-lite/screenshot.png?ver=2.4.4",
     "homepage": "https://wordpress.org/themes/vw-automobile-lite/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/vw-automobile-lite.2.4.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/vw-automobile-lite.2.4.4.zip"
   },
   {
     "name": "VW Bakers",
@@ -266546,7 +266618,7 @@
   {
     "name": "VW Church",
     "slug": "vw-church",
-    "version": "0.9.4",
+    "version": "0.9.6",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 0,
@@ -266554,12 +266626,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/vw-church/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/vw-church/screenshot.png?ver=0.9.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/vw-church/screenshot.png?ver=0.9.6",
     "homepage": "https://wordpress.org/themes/vw-church/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/vw-church.0.9.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/vw-church.0.9.6.zip"
   },
   {
     "name": "VW Cleaning Company",
@@ -266798,7 +266870,7 @@
   {
     "name": "VW Ecommerce Shop",
     "slug": "vw-ecommerce-shop",
-    "version": "1.5.4",
+    "version": "1.5.6",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 78,
@@ -266806,12 +266878,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/vw-ecommerce-shop/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/vw-ecommerce-shop/screenshot.png?ver=1.5.4",
+    "screenshot_url": "//ts.w.org/wp-content/themes/vw-ecommerce-shop/screenshot.png?ver=1.5.6",
     "homepage": "https://wordpress.org/themes/vw-ecommerce-shop/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/vw-ecommerce-shop.1.5.4.zip"
+    "download_link": "https://downloads.wordpress.org/theme/vw-ecommerce-shop.1.5.6.zip"
   },
   {
     "name": "VW Ecommerce Store",
@@ -267032,7 +267104,7 @@
   {
     "name": "VW Handyman Services",
     "slug": "vw-handyman-services",
-    "version": "1.3.5",
+    "version": "1.3.7",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 60,
@@ -267040,17 +267112,17 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/vw-handyman-services/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/vw-handyman-services/screenshot.png?ver=1.3.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/vw-handyman-services/screenshot.png?ver=1.3.7",
     "homepage": "https://wordpress.org/themes/vw-handyman-services/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/vw-handyman-services.1.3.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/vw-handyman-services.1.3.7.zip"
   },
   {
     "name": "VW Health Coaching",
     "slug": "vw-health-coaching",
-    "version": "1.9.3",
+    "version": "1.9.5",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 100,
@@ -267058,12 +267130,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/vw-health-coaching/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/vw-health-coaching/screenshot.png?ver=1.9.3",
+    "screenshot_url": "//ts.w.org/wp-content/themes/vw-health-coaching/screenshot.png?ver=1.9.5",
     "homepage": "https://wordpress.org/themes/vw-health-coaching/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/vw-health-coaching.1.9.3.zip"
+    "download_link": "https://downloads.wordpress.org/theme/vw-health-coaching.1.9.5.zip"
   },
   {
     "name": "VW Healthcare",
@@ -267410,7 +267482,7 @@
   {
     "name": "VW Medical Care",
     "slug": "vw-medical-care",
-    "version": "1.6.2",
+    "version": "1.6.4",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 100,
@@ -267418,12 +267490,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/vw-medical-care/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/vw-medical-care/screenshot.png?ver=1.6.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/vw-medical-care/screenshot.png?ver=1.6.4",
     "homepage": "https://wordpress.org/themes/vw-medical-care/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/vw-medical-care.1.6.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/vw-medical-care.1.6.4.zip"
   },
   {
     "name": "VW Minimalist",
@@ -267626,7 +267698,7 @@
   {
     "name": "VW Pet Care",
     "slug": "vw-pet-care",
-    "version": "0.7.2",
+    "version": "0.7.4",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 100,
@@ -267634,12 +267706,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/vw-pet-care/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/vw-pet-care/screenshot.png?ver=0.7.2",
+    "screenshot_url": "//ts.w.org/wp-content/themes/vw-pet-care/screenshot.png?ver=0.7.4",
     "homepage": "https://wordpress.org/themes/vw-pet-care/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/vw-pet-care.0.7.2.zip"
+    "download_link": "https://downloads.wordpress.org/theme/vw-pet-care.0.7.4.zip"
   },
   {
     "name": "VW Pet Shop",
@@ -268130,7 +268202,7 @@
   {
     "name": "VW Yoga Fitness",
     "slug": "vw-yoga-fitness",
-    "version": "2.4.5",
+    "version": "2.4.7",
     "author_name": "VW THEMES",
     "author_url": "https://profiles.wordpress.org/vowelweb/",
     "rating": 100,
@@ -268138,12 +268210,12 @@
     "requires_wordpress": "5.0",
     "requires_php": "7.2",
     "preview_url": "https://wp-themes.com/vw-yoga-fitness/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/vw-yoga-fitness/screenshot.png?ver=2.4.5",
+    "screenshot_url": "//ts.w.org/wp-content/themes/vw-yoga-fitness/screenshot.png?ver=2.4.7",
     "homepage": "https://wordpress.org/themes/vw-yoga-fitness/",
     "template": "",
     "is_commercial": true,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/vw-yoga-fitness.2.4.5.zip"
+    "download_link": "https://downloads.wordpress.org/theme/vw-yoga-fitness.2.4.7.zip"
   },
   {
     "name": "Vyro Blog",
@@ -270578,7 +270650,7 @@
   {
     "name": "Wedding TWP",
     "slug": "wedding-twp",
-    "version": "1.0",
+    "version": "1.1",
     "author_name": "Wptexture",
     "author_url": "https://profiles.wordpress.org/wptexture/",
     "rating": 0,
@@ -270586,12 +270658,12 @@
     "requires_wordpress": "5.4",
     "requires_php": "5.6",
     "preview_url": "https://wp-themes.com/wedding-twp/",
-    "screenshot_url": "//ts.w.org/wp-content/themes/wedding-twp/screenshot.png?ver=1.0",
+    "screenshot_url": "//ts.w.org/wp-content/themes/wedding-twp/screenshot.png?ver=1.1",
     "homepage": "https://wordpress.org/themes/wedding-twp/",
     "template": "wedding-elementor",
     "is_commercial": false,
     "is_community": false,
-    "download_link": "https://downloads.wordpress.org/theme/wedding-twp.1.0.zip"
+    "download_link": "https://downloads.wordpress.org/theme/wedding-twp.1.1.zip"
   },
   {
     "name": "WeddingDir Lite",
